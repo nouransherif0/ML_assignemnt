@@ -1,0 +1,1501 @@
+driver_id,join_date,vehicle_type,experience_months,home_zone,rating_avg
+5000,2026-03-29,hatchback,27,Zamalek,
+5001,2026-04-25,sedan,4,Garden City,4.6
+5002,2026-03-26,van,105,Dokki,4.24
+5003,2026-02-26,hatchback,28,Heliopolis,4.62
+5004,2026-04-12,sedan,29,Sheikh Zayed,
+5005,2026-02-18,sedan,59,Dokki,4.83
+5006,2026-01-18,sedan,51,Abdeen,
+5007,2026-02-20,sedan,56,Abdeen,4.63
+5008,2026-07-23,sedan,126,Downtown,4.4
+5009,2026-01-29,sedan,64,Nasr City,5.0
+5010,2026-03-16,hatchback,16,Nasr City,4.54
+5011,2026-04-11,sedan,50,Shubra,4.48
+5012,2026-03-29,hatchback,22,Shorouk,4.44
+5013,2026-02-09,sedan,85,Downtown,4.13
+5014,2026-03-08,sedan,15,Abdeen,4.5
+5015,2026-04-10,hatchback,58,Downtown,4.16
+5016,2026-03-15,hatchback,49,Abdeen,4.47
+5017,2026-02-08,hatchback,8,New Cairo,
+5018,2026-03-04,sedan,65,Abdeen,4.39
+5019,2026-04-09,sedan,59,Mohandessin,4.46
+5020,2026-03-28,hatchback,10,Garden City,4.78
+5021,2026-03-18,hatchback,21,Khanka,4.7
+5022,2026-03-05,hatchback,14,6th October,4.42
+5023,2026-03-26,sedan,59,Sheikh Zayed,4.77
+5024,2026-01-16,sedan,94,Zamalek,4.36
+5025,2026-01-17,hatchback,48,Qalyub,4.46
+5026,2026-02-10,hatchback,14,New Cairo,
+5027,2026-06-01,hatchback,4,Garden City,4.83
+5028,2026-02-10,sedan,54,Abdeen,4.33
+5029,2026-04-01,hatchback,6,Madinaty,4.7
+5030,2026-04-04,hatchback,45,Nasr City,4.6
+5031,2026-04-19,hatchback,9,Obour,4.28
+5032,2026-03-01,sedan,98,Zamalek,5.0
+5033,2026-04-02,sedan,19,Abdeen,4.45
+5034,2026-02-08,sedan,36,Nasr City,4.6
+5035,2026-02-20,sedan,55,Mohandessin,4.64
+5036,2026-01-13,hatchback,106,Badr City,4.39
+5037,2026-02-18,van,21,Obour,4.47
+5038,2026-02-28,hatchback,29,6th October,
+5039,2026-01-25,van,108,Nasr City,3.94
+5040,2026-01-31,sedan,13,New Cairo,5.0
+5041,2026-02-13,sedan,35,Heliopolis,4.34
+5042,2026-02-23,sedan,42,Zamalek,4.65
+5043,2026-04-07,sedan,26,Madinaty,4.21
+5044,2026-02-14,van,18,Heliopolis,4.61
+5045,2026-01-31,sedan,37,Abdeen,4.52
+5046,2026-03-23,sedan,22,Downtown,4.75
+5047,2026-05-06,sedan,8,Zamalek,4.62
+5048,2026-04-24,hatchback,10,Heliopolis,4.63
+5049,2026-04-11,sedan,40,Shorouk,4.84
+5050,2026-02-04,hatchback,49,Agouza,4.64
+5051,2026-04-03,sedan,40,Ramses,
+5052,2026-03-29,sedan,26,Shubra,4.5
+5053,2026-03-29,hatchback,18,Ramses,4.38
+5054,2026-06-19,sedan,28,Helwan,4.57
+5055,2026-01-18,sedan,83,6th October,4.28
+5056,2026-02-17,sedan,23,Sheikh Zayed,4.3
+5057,2026-03-04,sedan,100,Downtown,4.54
+5058,2026-01-12,van,69,Shorouk,4.26
+5059,2026-03-04,sedan,16,Agouza,4.44
+5060,2026-02-04,hatchback,21,Cairo Airport,4.77
+5061,2026-04-27,sedan,14,Cairo Airport,4.4
+5062,2026-02-17,sedan,37,Shubra,4.49
+5063,2026-02-17,sedan,26,Nasr City,4.71
+5064,2026-02-28,sedan,38,Dokki,
+5065,2026-03-01,sedan,25,Dokki,4.74
+5066,2026-02-18,sedan,17,Shorouk,4.39
+5067,2026-04-04,sedan,11,Madinaty,
+5068,2026-05-23,sedan,29,Shubra,
+5069,2026-04-19,sedan,10,Downtown,4.39
+5070,2026-01-29,hatchback,77,6th October,4.62
+5071,2026-03-27,sedan,38,Helwan,4.82
+5072,2026-06-13,sedan,25,Abdeen,4.92
+5073,2026-02-14,sedan,37,Obour,4.62
+5074,2026-02-03,sedan,50,Sheikh Zayed,4.61
+5075,2026-02-25,sedan,37,Maadi,
+5076,2026-02-21,hatchback,76,Dokki,4.55
+5077,2026-01-14,hatchback,58,Shubra,4.44
+5078,2026-07-05,hatchback,75,Qalyub,4.38
+5079,2026-04-14,sedan,7,Qalyub,4.77
+5080,2026-04-11,hatchback,18,Zamalek,4.75
+5081,2026-02-21,sedan,61,Nasr City,
+5082,2026-03-13,sedan,41,Badr City,4.54
+5083,2026-02-02,sedan,14,Nasr City,
+5084,2026-01-27,van,99,Mohandessin,4.7
+5085,2026-03-30,van,36,Heliopolis,4.49
+5086,2026-05-30,sedan,30,Ramses,4.18
+5087,2026-07-09,van,50,Dokki,4.61
+5088,2026-04-09,hatchback,27,Shubra,4.58
+5089,2026-03-25,van,61,Dokki,4.38
+5090,2026-04-11,sedan,13,Nasr City,
+5091,2026-02-16,van,30,Helwan,4.63
+5092,2026-02-16,van,65,Nasr City,
+5093,2026-04-21,sedan,30,Shorouk,4.63
+5094,2026-02-04,hatchback,23,Agouza,4.28
+5095,2026-03-14,sedan,38,Abdeen,4.46
+5096,2026-03-21,hatchback,64,Heliopolis,
+5097,2026-02-28,hatchback,83,Obour,4.5
+5098,2025-12-29,sedan,111,Zamalek,4.5
+5099,2026-03-29,sedan,17,Zamalek,4.69
+5100,2026-03-15,hatchback,41,Madinaty,4.38
+5101,2026-03-05,sedan,52,Madinaty,4.25
+5102,2026-01-19,sedan,58,Zamalek,4.43
+5103,2026-02-24,sedan,43,Mohandessin,4.66
+5104,2026-08-14,hatchback,33,Abdeen,4.65
+5105,2026-03-15,hatchback,23,Agouza,
+5106,2026-04-12,sedan,13,Mohandessin,4.38
+5107,2026-02-13,sedan,47,Agouza,4.51
+5108,2026-04-01,hatchback,43,New Cairo,4.63
+5109,2026-02-26,sedan,82,Downtown,4.44
+5110,2026-02-10,sedan,42,Shorouk,4.54
+5111,2026-03-03,hatchback,116,Shubra,4.91
+5112,2026-03-03,sedan,70,Badr City,4.71
+5113,2026-01-29,sedan,92,Heliopolis,4.64
+5114,2026-01-03,sedan,91,Nasr City,4.62
+5115,2026-04-12,sedan,9,Mohandessin,
+5116,2026-03-16,sedan,31,6th October,4.77
+5117,2026-02-24,sedan,20,Mohandessin,4.62
+5118,2026-04-01,sedan,8,Mohandessin,4.72
+5119,2026-04-07,hatchback,5,Mohandessin,4.43
+5120,2026-05-26,sedan,25,Khanka,4.41
+5121,2026-01-14,hatchback,63,Mohandessin,4.81
+5122,2026-03-05,sedan,63,Zamalek,4.92
+5123,2026-02-19,hatchback,63,Heliopolis,4.67
+5124,2026-02-15,hatchback,41,Shorouk,4.66
+5125,2026-03-25,van,32,Agouza,
+5126,2026-05-17,hatchback,139,Garden City,4.61
+5127,2026-02-07,van,29,Garden City,4.41
+5128,2026-06-17,sedan,13,Ramses,4.65
+5129,2026-02-04,sedan,35,Helwan,4.48
+5130,2026-04-05,sedan,45,Shubra,4.91
+5131,2026-07-05,sedan,19,Agouza,4.77
+5132,2026-02-26,sedan,37,Shubra,4.56
+5133,2026-01-25,sedan,38,Helwan,
+5134,2026-03-04,van,76,Dokki,4.51
+5135,2026-02-02,hatchback,25,Maadi,
+5136,2026-04-03,hatchback,34,Madinaty,4.55
+5137,2026-08-07,van,42,Qalyub,4.48
+5138,2026-02-16,sedan,77,Mohandessin,4.75
+5139,2026-07-27,sedan,94,Shorouk,
+5140,2026-02-03,sedan,117,Mohandessin,
+5141,2026-01-25,van,77,Nasr City,4.59
+5142,2026-02-28,sedan,48,Abdeen,
+5143,2026-04-20,sedan,10,Zamalek,4.6
+5144,2026-03-09,sedan,61,Ramses,4.71
+5145,2026-03-31,sedan,35,Heliopolis,4.34
+5146,2026-07-31,hatchback,28,Garden City,4.59
+5147,2026-02-07,sedan,100,Garden City,
+5148,2026-03-20,sedan,27,Khanka,4.28
+5149,2026-03-14,van,13,6th October,4.69
+5150,2026-02-25,sedan,60,Dokki,4.44
+5151,2026-02-22,hatchback,26,Helwan,4.36
+5152,2026-02-19,sedan,68,Dokki,4.14
+5153,2026-03-27,hatchback,18,Cairo Airport,
+5154,2026-04-28,hatchback,9,6th October,4.48
+5155,2026-04-19,van,24,Dokki,4.64
+5156,2026-03-15,sedan,12,Tora,4.33
+5157,2026-03-20,sedan,26,Shorouk,
+5158,2026-01-13,hatchback,67,Madinaty,4.4
+5159,2026-02-23,hatchback,62,Shubra,4.78
+5160,2026-08-12,sedan,140,Sheikh Zayed,4.22
+5161,2026-03-13,sedan,62,Obour,4.78
+5162,2026-02-12,sedan,40,Madinaty,4.54
+5163,2026-01-31,sedan,24,6th October,4.38
+5164,2026-01-23,sedan,29,Dokki,4.66
+5165,2026-01-28,hatchback,38,Heliopolis,
+5166,2026-02-04,sedan,34,Shubra,4.61
+5167,2026-02-20,sedan,51,Abdeen,4.69
+5168,2026-02-11,hatchback,28,Dokki,4.57
+5169,2026-02-11,sedan,10,Abdeen,4.4
+5170,2026-02-17,sedan,55,Shubra,4.13
+5171,2026-03-06,hatchback,74,Agouza,
+5172,2026-05-11,hatchback,58,Ramses,
+5173,2026-06-02,sedan,33,Nasr City,4.75
+5174,2026-04-03,sedan,26,Shubra,4.51
+5175,2026-03-18,sedan,10,Helwan,4.75
+5176,2026-06-20,hatchback,52,Downtown,4.86
+5177,2026-03-17,sedan,39,Abdeen,4.58
+5178,2026-01-12,van,71,Cairo Airport,4.56
+5179,2026-04-07,hatchback,28,Downtown,4.85
+5180,2026-02-11,sedan,49,Mohandessin,4.35
+5181,2026-01-29,sedan,77,Abdeen,4.62
+5182,2026-04-11,sedan,10,Cairo Airport,
+5183,2026-03-03,sedan,23,Abdeen,4.22
+5184,2026-01-29,sedan,25,Qalyub,4.7
+5185,2026-03-25,hatchback,37,Shorouk,4.48
+5186,2026-01-19,hatchback,48,6th October,4.39
+5187,2026-01-26,van,37,Dokki,4.58
+5188,2026-04-04,sedan,35,Obour,4.36
+5189,2026-02-10,sedan,15,New Cairo,
+5190,2026-02-06,sedan,44,Downtown,4.65
+5191,2026-03-12,sedan,22,6th October,4.7
+5192,2026-05-25,sedan,121,Agouza,4.46
+5193,2026-04-04,sedan,10,Khanka,4.35
+5194,2026-02-09,sedan,59,Qalyub,4.48
+5195,2026-01-14,hatchback,64,Dokki,4.48
+5196,2026-02-19,van,7,Shubra,4.26
+5197,2026-02-28,sedan,101,Sheikh Zayed,4.4
+5198,2026-01-24,sedan,33,Ramses,4.71
+5199,2026-06-18,hatchback,48,Downtown,4.52
+5200,2026-03-21,sedan,41,Mohandessin,4.56
+5201,2026-04-25,sedan,16,Maadi,
+5202,2026-03-18,sedan,5,Agouza,4.59
+5203,2026-04-02,sedan,13,Garden City,4.38
+5204,2026-01-29,hatchback,21,Badr City,
+5205,2026-07-08,sedan,30,Abdeen,4.52
+5206,2026-03-13,sedan,10,Abdeen,
+5207,2026-03-15,sedan,28,6th October,4.65
+5208,2026-02-08,sedan,13,Nasr City,
+5209,2026-02-12,sedan,23,Nasr City,4.45
+5210,2026-02-08,hatchback,14,Helwan,
+5211,2026-02-06,van,18,Helwan,4.68
+5212,2026-02-04,van,64,Heliopolis,4.72
+5213,2026-02-26,sedan,48,Nasr City,4.51
+5214,2026-02-27,hatchback,114,Madinaty,4.73
+5215,2026-04-18,van,20,Ramses,
+5216,2026-04-25,hatchback,7,Mohandessin,4.27
+5217,2026-01-17,sedan,57,Abdeen,
+5218,2026-06-07,hatchback,35,Shubra,4.66
+5219,2026-01-30,sedan,56,Tora,4.74
+5220,2026-04-05,sedan,36,Agouza,5.0
+5221,2026-04-24,sedan,20,Dokki,4.39
+5222,2026-08-05,sedan,126,Ramses,4.54
+5223,2026-02-16,sedan,24,6th October,4.53
+5224,2026-03-20,sedan,16,Downtown,4.38
+5225,2026-03-26,sedan,59,Mohandessin,4.31
+5226,2026-04-06,hatchback,20,Nasr City,4.53
+5227,2026-03-16,hatchback,26,Mohandessin,4.73
+5228,2026-02-11,sedan,33,Maadi,4.56
+5229,2026-02-18,sedan,18,Downtown,4.64
+5230,2026-03-21,sedan,60,Mohandessin,
+5231,2026-03-23,van,9,Zamalek,
+5232,2026-01-24,sedan,55,Nasr City,4.45
+5233,2026-02-11,sedan,36,Agouza,4.32
+5234,2026-03-22,hatchback,70,Nasr City,4.58
+5235,2026-04-20,sedan,17,Abdeen,4.57
+5236,2026-01-24,sedan,51,Madinaty,4.51
+5237,2026-04-08,sedan,11,Heliopolis,4.78
+5238,2026-01-25,sedan,28,6th October,4.62
+5239,2026-04-17,hatchback,44,6th October,4.47
+5240,2026-03-03,van,35,Abdeen,
+5241,2026-02-14,sedan,44,Badr City,4.53
+5242,2026-02-08,van,27,Helwan,
+5243,2026-03-07,sedan,11,Shubra,4.63
+5244,2026-02-16,sedan,93,Zamalek,4.57
+5245,2026-02-23,van,19,Downtown,4.37
+5246,2026-03-31,hatchback,7,Downtown,4.9
+5247,2026-02-03,sedan,58,Mohandessin,4.46
+5248,2026-02-15,hatchback,15,Madinaty,4.41
+5249,2026-04-06,sedan,67,Downtown,4.71
+5250,2026-04-15,van,11,Downtown,4.1
+5251,2026-03-10,sedan,15,Abdeen,
+5252,2026-02-20,sedan,24,Nasr City,4.6
+5253,2026-02-18,hatchback,106,Agouza,4.81
+5254,2026-04-14,van,24,Heliopolis,4.67
+5255,2026-03-22,sedan,92,Cairo Airport,4.53
+5256,2026-04-09,sedan,18,Khanka,4.49
+5257,2026-02-19,hatchback,59,Heliopolis,4.83
+5258,2026-07-17,sedan,47,6th October,4.79
+5259,2026-04-07,hatchback,17,Mohandessin,4.66
+5260,2026-02-16,sedan,30,Qalyub,4.64
+5261,2026-03-31,sedan,25,Shubra,4.84
+5262,2026-02-28,sedan,40,Zamalek,
+5263,2026-01-22,hatchback,44,Nasr City,
+5264,2026-02-27,sedan,31,Qalyub,4.18
+5265,2026-02-15,sedan,13,Badr City,4.64
+5266,2026-04-08,sedan,44,Maadi,4.58
+5267,2026-03-20,sedan,29,Zamalek,
+5268,2026-01-29,sedan,28,Obour,4.12
+5269,2026-03-13,sedan,28,6th October,4.77
+5270,2026-02-19,sedan,35,New Cairo,
+5271,2026-02-02,hatchback,69,Nasr City,4.57
+5272,2026-06-01,hatchback,17,6th October,4.55
+5273,2026-08-11,hatchback,44,Cairo Airport,
+5274,2026-03-17,sedan,26,Helwan,4.4
+5275,2026-03-20,hatchback,43,Ramses,4.53
+5276,2026-02-28,sedan,140,Khanka,4.31
+5277,2026-07-30,sedan,2,Zamalek,4.64
+5278,2026-04-01,sedan,38,Abdeen,4.81
+5279,2026-03-11,van,35,Nasr City,4.63
+5280,2026-06-08,hatchback,8,Mohandessin,4.38
+5281,2026-05-23,sedan,43,Heliopolis,4.17
+5282,2026-02-10,hatchback,20,Heliopolis,4.5
+5283,2026-02-04,hatchback,90,Agouza,4.81
+5284,2026-06-13,sedan,34,Agouza,4.52
+5285,2026-03-18,sedan,47,Heliopolis,
+5286,2026-03-27,sedan,74,Khanka,4.7
+5287,2026-02-08,sedan,13,Mohandessin,4.4
+5288,2026-01-22,hatchback,74,Zamalek,4.4
+5289,2026-02-01,sedan,8,Sheikh Zayed,4.49
+5290,2026-04-17,sedan,5,New Cairo,4.79
+5291,2026-03-24,van,22,Zamalek,
+5292,2026-02-03,sedan,46,Cairo Airport,4.81
+5293,2026-04-23,sedan,20,Abdeen,4.81
+5294,2026-05-17,sedan,48,Ramses,4.64
+5295,2026-05-01,sedan,37,Abdeen,4.39
+5296,2026-01-29,van,21,Helwan,4.39
+5297,2026-03-12,van,59,Heliopolis,4.62
+5298,2026-01-31,sedan,29,Obour,4.62
+5299,2026-03-13,hatchback,50,Sheikh Zayed,4.48
+5300,2026-01-23,sedan,42,Qalyub,4.52
+5301,2026-03-19,hatchback,60,Tora,
+5302,2026-02-23,sedan,21,Agouza,4.2
+5303,2026-01-27,sedan,48,Qalyub,4.72
+5304,2026-03-09,hatchback,53,Mohandessin,4.54
+5305,2026-01-22,sedan,98,Ramses,4.63
+5306,2026-02-24,sedan,9,Maadi,
+5307,2026-01-29,sedan,28,Maadi,4.42
+5308,2026-01-23,sedan,35,New Cairo,4.63
+5309,2026-01-29,sedan,36,Helwan,4.74
+5310,2026-03-10,hatchback,37,Dokki,4.88
+5311,2026-06-29,sedan,21,Obour,4.46
+5312,2026-04-14,sedan,34,Downtown,4.3
+5313,2026-03-18,sedan,21,Tora,4.62
+5314,2026-04-01,sedan,30,Shubra,4.77
+5315,2026-03-05,sedan,19,Abdeen,4.05
+5316,2026-03-03,sedan,29,Ramses,
+5317,2026-02-18,sedan,87,Ramses,4.65
+5318,2026-03-23,sedan,42,Cairo Airport,4.75
+5319,2026-01-30,sedan,36,Qalyub,4.24
+5320,2026-02-20,sedan,26,6th October,4.73
+5321,2026-06-13,van,50,Dokki,4.64
+5322,2026-02-09,hatchback,17,Agouza,4.68
+5323,2026-01-16,hatchback,61,Dokki,4.73
+5324,2026-07-15,hatchback,24,Downtown,4.47
+5325,2026-03-15,sedan,19,Ramses,
+5326,2026-05-21,hatchback,28,Shorouk,4.36
+5327,2026-03-25,sedan,33,6th October,
+5328,2026-03-31,hatchback,38,Ramses,4.78
+5329,2026-01-18,sedan,70,Sheikh Zayed,4.72
+5330,2026-02-04,sedan,36,Maadi,4.21
+5331,2026-02-12,van,32,Madinaty,
+5332,2026-01-29,sedan,48,Agouza,
+5333,2026-06-29,sedan,27,Garden City,4.38
+5334,2026-03-08,sedan,14,6th October,4.38
+5335,2026-02-01,hatchback,14,Shubra,4.85
+5336,2026-08-13,hatchback,31,6th October,4.85
+5337,2026-03-17,hatchback,133,Mohandessin,
+5338,2026-01-21,sedan,34,Dokki,4.57
+5339,2026-02-09,sedan,23,Downtown,4.83
+5340,2026-03-28,van,33,Nasr City,4.46
+5341,2026-04-05,sedan,49,Mohandessin,
+5342,2026-04-09,sedan,17,Garden City,
+5343,2026-03-07,sedan,19,6th October,4.8
+5344,2026-03-20,hatchback,16,Zamalek,
+5345,2026-06-24,sedan,54,Tora,
+5346,2026-05-12,sedan,10,Shubra,4.96
+5347,2026-07-18,sedan,13,Khanka,4.67
+5348,2026-02-07,sedan,65,6th October,
+5349,2026-01-28,hatchback,24,Sheikh Zayed,4.48
+5350,2026-04-02,hatchback,7,Abdeen,4.77
+5351,2026-03-15,sedan,19,Zamalek,4.5
+5352,2026-04-04,sedan,40,Garden City,
+5353,2026-01-31,sedan,34,Nasr City,
+5354,2026-03-04,hatchback,4,Garden City,4.52
+5355,2026-03-26,sedan,48,Mohandessin,
+5356,2026-03-08,sedan,90,Maadi,4.32
+5357,2026-03-30,sedan,15,Shubra,4.61
+5358,2026-03-14,van,49,Maadi,4.51
+5359,2026-04-03,sedan,8,Cairo Airport,4.43
+5360,2026-02-05,sedan,17,Mohandessin,4.66
+5361,2026-02-02,hatchback,32,Ramses,4.66
+5362,2026-04-12,sedan,46,Agouza,4.58
+5363,2026-06-28,hatchback,39,6th October,
+5364,2026-01-29,van,49,Shorouk,4.57
+5365,2026-04-09,hatchback,62,Nasr City,4.51
+5366,2026-02-16,sedan,48,6th October,4.64
+5367,2026-03-26,sedan,31,Nasr City,4.61
+5368,2026-06-07,hatchback,45,Garden City,4.71
+5369,2026-06-12,sedan,89,Agouza,4.72
+5370,2026-03-15,sedan,32,Shubra,4.61
+5371,2026-04-05,sedan,29,Qalyub,4.91
+5372,2026-02-06,sedan,31,Khanka,4.45
+5373,2026-02-27,hatchback,45,Garden City,4.5
+5374,2026-06-06,hatchback,35,Ramses,4.51
+5375,2026-01-12,sedan,61,Helwan,4.48
+5376,2026-06-26,sedan,18,Abdeen,
+5377,2026-04-20,sedan,20,Ramses,
+5378,2026-04-03,sedan,32,Maadi,4.68
+5379,2026-03-03,van,13,Qalyub,4.73
+5380,2026-03-11,van,15,Nasr City,4.63
+5381,2026-02-07,sedan,4,Khanka,
+5382,2026-02-19,sedan,17,Maadi,4.9
+5383,2026-05-22,hatchback,14,Maadi,4.22
+5384,2026-02-12,hatchback,23,Shubra,4.64
+5385,2026-02-11,sedan,51,Cairo Airport,
+5386,2026-04-01,sedan,36,Khanka,
+5387,2026-02-26,sedan,103,Maadi,4.73
+5388,2026-03-14,van,10,Garden City,4.19
+5389,2026-03-22,sedan,19,Zamalek,4.61
+5390,2026-01-15,hatchback,112,Sheikh Zayed,4.58
+5391,2026-03-05,sedan,12,Obour,4.78
+5392,2026-04-19,hatchback,14,6th October,
+5393,2026-03-19,hatchback,27,Cairo Airport,4.61
+5394,2026-01-20,sedan,109,Ramses,4.52
+5395,2026-01-23,sedan,37,Tora,4.56
+5396,2026-03-06,hatchback,37,Shorouk,4.53
+5397,2026-02-28,hatchback,81,Abdeen,4.63
+5398,2026-05-20,hatchback,36,Madinaty,4.68
+5399,2026-04-14,sedan,14,New Cairo,4.38
+5400,2026-02-09,hatchback,11,Agouza,4.6
+5401,2026-04-07,sedan,31,Ramses,4.39
+5402,2026-04-04,sedan,12,New Cairo,
+5403,2026-04-13,sedan,18,Badr City,4.63
+5404,2026-03-15,sedan,59,Badr City,4.63
+5405,2026-02-27,sedan,17,Shubra,4.41
+5406,2026-03-08,hatchback,18,Agouza,
+5407,2026-03-22,sedan,44,Maadi,4.63
+5408,2026-07-15,sedan,63,Heliopolis,4.74
+5409,2026-03-05,sedan,16,Abdeen,4.19
+5410,2026-03-29,hatchback,11,Zamalek,4.63
+5411,2026-04-13,van,26,Nasr City,4.41
+5412,2026-02-21,hatchback,25,Badr City,4.31
+5413,2026-02-17,hatchback,55,Madinaty,
+5414,2026-03-23,hatchback,45,Agouza,4.76
+5415,2026-03-03,hatchback,7,Nasr City,4.51
+5416,2026-03-24,sedan,46,Heliopolis,
+5417,2026-02-04,sedan,58,Cairo Airport,4.14
+5418,2026-03-17,sedan,49,Dokki,4.45
+5419,2026-04-14,sedan,5,Madinaty,4.64
+5420,2026-04-22,hatchback,27,Maadi,4.4
+5421,2026-03-25,hatchback,19,Badr City,
+5422,2026-07-03,sedan,29,Zamalek,
+5423,2026-03-03,sedan,5,Abdeen,4.43
+5424,2026-03-23,sedan,32,Shubra,4.91
+5425,2026-01-22,sedan,63,Badr City,
+5426,2026-02-17,sedan,42,Abdeen,4.77
+5427,2026-01-24,van,57,Ramses,4.13
+5428,2026-03-16,hatchback,128,Ramses,
+5429,2026-03-10,sedan,106,Shubra,
+5430,2026-02-08,van,11,New Cairo,4.76
+5431,2026-02-07,hatchback,120,Obour,4.26
+5432,2026-03-20,sedan,13,Garden City,
+5433,2026-02-07,hatchback,6,Maadi,4.41
+5434,2026-03-15,sedan,51,Nasr City,4.87
+5435,2026-03-08,hatchback,63,Downtown,4.81
+5436,2026-04-02,hatchback,54,Garden City,4.86
+5437,2026-04-19,sedan,18,Zamalek,
+5438,2026-02-23,sedan,15,6th October,4.46
+5439,2026-02-18,sedan,53,Downtown,4.72
+5440,2026-03-22,hatchback,58,Badr City,4.58
+5441,2026-07-22,sedan,14,Abdeen,
+5442,2026-04-26,sedan,5,Khanka,
+5443,2026-03-24,hatchback,102,Khanka,4.62
+5444,2026-02-08,hatchback,35,Shubra,4.51
+5445,2026-03-18,hatchback,11,6th October,4.35
+5446,2026-02-25,sedan,27,Shubra,4.42
+5447,2026-03-17,sedan,59,Zamalek,4.9
+5448,2026-04-05,hatchback,33,Agouza,4.7
+5449,2026-02-04,hatchback,62,Ramses,4.64
+5450,2026-03-22,sedan,13,Madinaty,
+5451,2026-07-09,sedan,50,Garden City,4.56
+5452,2026-01-14,hatchback,59,Khanka,4.44
+5453,2026-02-03,sedan,31,Mohandessin,4.68
+5454,2026-08-05,hatchback,23,Zamalek,4.26
+5455,2026-02-07,sedan,65,Zamalek,4.58
+5456,2026-03-16,hatchback,32,Dokki,4.78
+5457,2026-03-22,sedan,20,Zamalek,4.43
+5458,2026-02-25,sedan,25,Shubra,4.56
+5459,2026-06-14,sedan,8,Heliopolis,
+5460,2026-02-04,sedan,36,Khanka,4.09
+5461,2026-04-12,hatchback,15,6th October,
+5462,2026-04-04,sedan,50,Tora,4.73
+5463,2026-04-11,sedan,55,Nasr City,4.5
+5464,2026-03-13,hatchback,126,Obour,4.48
+5465,2026-02-17,sedan,19,Heliopolis,4.6
+5466,2026-04-12,hatchback,21,Nasr City,4.37
+5467,2026-02-17,hatchback,66,Abdeen,4.52
+5468,2026-04-01,sedan,20,Shorouk,
+5469,2026-04-04,sedan,5,Qalyub,4.7
+5470,2026-03-12,hatchback,75,Helwan,
+5471,2026-01-26,sedan,24,Zamalek,4.72
+5472,2026-04-12,hatchback,26,Obour,4.51
+5473,2026-02-15,hatchback,45,Dokki,4.54
+5474,2026-02-22,sedan,21,Madinaty,
+5475,2026-04-25,hatchback,10,Nasr City,4.54
+5476,2026-01-11,hatchback,74,Obour,4.75
+5477,2026-02-16,hatchback,25,Dokki,
+5478,2026-02-13,hatchback,53,Shubra,4.79
+5479,2026-03-10,sedan,78,Mohandessin,4.65
+5480,2026-03-13,sedan,36,Dokki,4.61
+5481,2026-01-25,hatchback,59,6th October,4.42
+5482,2026-03-06,sedan,49,Heliopolis,4.58
+5483,2026-02-17,hatchback,57,Khanka,4.65
+5484,2026-03-30,sedan,35,Qalyub,4.73
+5485,2026-03-09,sedan,80,Mohandessin,
+5486,2026-04-06,sedan,25,Maadi,4.79
+5487,2026-04-18,sedan,23,Badr City,4.25
+5488,2026-04-25,hatchback,4,Tora,4.75
+5489,2026-03-08,hatchback,17,New Cairo,4.88
+5490,2026-04-13,van,35,Ramses,4.58
+5491,2026-03-24,sedan,17,Nasr City,4.34
+5492,2026-02-14,sedan,90,Shubra,4.35
+5493,2026-01-31,sedan,12,Garden City,
+5494,2026-04-02,sedan,86,Abdeen,4.65
+5495,2026-04-22,sedan,21,Cairo Airport,4.12
+5496,2026-04-08,sedan,67,Helwan,4.34
+5497,2026-01-30,hatchback,29,Downtown,4.42
+5498,2026-01-30,hatchback,25,Madinaty,4.4
+5499,2026-04-11,hatchback,46,Tora,4.3
+5500,2026-03-31,sedan,8,Ramses,4.3
+5501,2026-04-02,van,58,Heliopolis,4.77
+5502,2026-05-05,van,16,New Cairo,4.81
+5503,2026-06-13,hatchback,11,6th October,4.3
+5504,2026-06-30,sedan,26,Obour,4.44
+5505,2026-02-17,hatchback,37,Nasr City,4.76
+5506,2026-03-08,sedan,34,Maadi,4.49
+5507,2026-01-17,sedan,59,Shubra,4.59
+5508,2026-01-31,hatchback,39,Heliopolis,4.85
+5509,2026-03-15,sedan,27,Downtown,4.25
+5510,2026-02-07,sedan,60,Heliopolis,
+5511,2026-02-15,hatchback,11,Maadi,4.58
+5512,2026-03-26,sedan,18,Maadi,4.51
+5513,2026-02-21,hatchback,40,Zamalek,4.71
+5514,2026-01-24,hatchback,57,Shubra,4.21
+5515,2026-03-11,hatchback,49,6th October,4.37
+5516,2026-01-28,sedan,38,Nasr City,4.23
+5517,2026-03-06,hatchback,56,Sheikh Zayed,4.77
+5518,2026-04-04,hatchback,16,Cairo Airport,4.99
+5519,2026-03-03,sedan,63,Abdeen,4.62
+5520,2026-03-03,sedan,24,Abdeen,4.55
+5521,2026-04-12,sedan,54,Zamalek,4.55
+5522,2026-01-13,sedan,75,Heliopolis,4.4
+5523,2026-06-13,sedan,64,Abdeen,4.35
+5524,2026-03-06,sedan,14,Zamalek,4.59
+5525,2026-04-07,van,10,Abdeen,4.63
+5526,2026-03-16,van,75,Downtown,4.48
+5527,2026-05-31,sedan,13,Ramses,4.33
+5528,2026-03-25,van,48,Garden City,
+5529,2026-03-17,sedan,7,Obour,4.67
+5530,2026-03-25,sedan,37,Sheikh Zayed,4.46
+5531,2026-02-02,sedan,56,Madinaty,4.59
+5532,2026-06-02,hatchback,19,Agouza,4.89
+5533,2026-02-25,sedan,81,Cairo Airport,4.12
+5534,2026-03-26,hatchback,40,Heliopolis,
+5535,2026-02-20,hatchback,9,Abdeen,4.35
+5536,2026-03-06,sedan,17,Garden City,4.88
+5537,2026-03-14,hatchback,11,Zamalek,4.55
+5538,2026-01-20,sedan,40,Helwan,4.29
+5539,2026-02-07,sedan,60,Tora,4.37
+5540,2026-02-06,hatchback,29,Agouza,4.88
+5541,2026-03-11,van,40,Badr City,4.41
+5542,2026-01-25,hatchback,60,Obour,4.47
+5543,2026-01-16,sedan,59,Khanka,4.85
+5544,2026-02-02,sedan,12,Shorouk,4.41
+5545,2026-01-18,sedan,69,Maadi,
+5546,2026-04-06,sedan,10,Heliopolis,
+5547,2026-01-26,hatchback,52,Helwan,
+5548,2026-04-10,sedan,36,Zamalek,4.56
+5549,2026-02-24,hatchback,48,Badr City,4.77
+5550,2026-02-01,sedan,3,Mohandessin,4.46
+5551,2026-04-05,sedan,19,Abdeen,4.63
+5552,2026-02-16,sedan,26,Mohandessin,
+5553,2026-03-14,sedan,34,6th October,4.66
+5554,2026-03-19,van,16,Garden City,4.47
+5555,2026-02-23,van,48,6th October,4.49
+5556,2026-01-20,hatchback,42,Nasr City,4.8
+5557,2026-03-12,hatchback,34,Madinaty,4.52
+5558,2026-02-09,sedan,61,Khanka,
+5559,2026-02-24,sedan,34,Abdeen,4.63
+5560,2026-02-13,van,23,Tora,
+5561,2026-03-20,van,30,Obour,4.2
+5562,2026-04-05,sedan,18,Shubra,4.73
+5563,2026-02-03,van,116,Ramses,4.2
+5564,2026-03-01,sedan,37,6th October,4.45
+5565,2026-03-12,hatchback,59,Abdeen,4.72
+5566,2026-02-26,hatchback,15,Shorouk,4.39
+5567,2026-03-10,hatchback,12,Madinaty,4.36
+5568,2026-04-08,sedan,43,Zamalek,4.68
+5569,2026-02-03,sedan,36,6th October,
+5570,2026-03-28,sedan,47,Madinaty,
+5571,2026-08-12,hatchback,43,Zamalek,4.78
+5572,2026-03-26,sedan,50,Nasr City,
+5573,2026-04-01,sedan,26,Abdeen,4.89
+5574,2026-07-27,hatchback,25,Badr City,
+5575,2026-03-01,sedan,80,Zamalek,4.5
+5576,2026-07-21,sedan,36,Ramses,4.52
+5577,2026-03-09,sedan,16,6th October,4.51
+5578,2026-03-08,hatchback,21,Downtown,4.74
+5579,2026-02-03,sedan,23,Mohandessin,4.64
+5580,2026-01-30,sedan,31,Shorouk,4.61
+5581,2026-02-11,van,100,Ramses,4.75
+5582,2026-04-11,hatchback,15,Garden City,4.6
+5583,2026-02-10,sedan,49,Badr City,4.38
+5584,2026-07-07,hatchback,11,Madinaty,4.2
+5585,2026-07-15,sedan,39,Abdeen,4.7
+5586,2026-03-10,sedan,37,Madinaty,4.73
+5587,2026-04-13,sedan,25,Cairo Airport,
+5588,2026-03-20,sedan,32,Obour,4.49
+5589,2026-03-30,hatchback,6,Abdeen,4.69
+5590,2026-05-03,sedan,54,Garden City,4.67
+5591,2026-01-27,hatchback,99,6th October,4.37
+5592,2026-03-30,hatchback,12,Maadi,4.6
+5593,2026-01-21,sedan,54,Shorouk,4.36
+5594,2026-02-23,sedan,6,Heliopolis,4.33
+5595,2026-04-17,sedan,14,Zamalek,
+5596,2026-03-22,sedan,48,Downtown,
+5597,2026-02-19,van,55,Abdeen,4.77
+5598,2026-03-23,sedan,17,Abdeen,4.36
+5599,2026-04-18,hatchback,12,Shubra,4.4
+5600,2026-07-30,sedan,10,Garden City,
+5601,2026-02-24,sedan,107,Agouza,4.79
+5602,2026-01-21,hatchback,53,Dokki,4.66
+5603,2026-02-17,hatchback,36,Mohandessin,
+5604,2026-01-18,sedan,56,Ramses,
+5605,2026-03-10,van,32,Zamalek,4.78
+5606,2026-04-16,sedan,33,Mohandessin,4.45
+5607,2026-07-24,sedan,36,Downtown,4.41
+5608,2026-02-10,sedan,35,Agouza,4.31
+5609,2026-02-08,sedan,29,Zamalek,
+5610,2026-04-05,van,36,Abdeen,4.57
+5611,2026-03-22,sedan,18,Zamalek,
+5612,2026-03-24,hatchback,33,Abdeen,4.31
+5613,2026-07-31,hatchback,53,Nasr City,4.07
+5614,2026-02-18,hatchback,15,Tora,
+5615,2026-02-17,van,44,Obour,
+5616,2026-01-13,sedan,73,Madinaty,4.39
+5617,2026-04-04,sedan,20,Mohandessin,4.72
+5618,2026-02-21,sedan,68,Heliopolis,
+5619,2026-03-03,van,9,Obour,4.24
+5620,2026-02-22,sedan,20,Tora,4.51
+5621,2026-03-16,van,68,Garden City,4.55
+5622,2026-02-26,van,9,Agouza,4.55
+5623,2026-03-28,sedan,17,Badr City,4.48
+5624,2026-01-31,sedan,33,Downtown,
+5625,2026-03-13,hatchback,5,Sheikh Zayed,4.38
+5626,2026-06-28,sedan,35,Sheikh Zayed,4.75
+5627,2026-04-11,hatchback,37,Maadi,4.89
+5628,2026-06-13,sedan,52,Badr City,4.56
+5629,2026-01-08,hatchback,140,Cairo Airport,4.8
+5630,2026-03-18,sedan,14,Maadi,4.74
+5631,2026-03-14,hatchback,66,New Cairo,4.44
+5632,2026-03-27,sedan,37,Helwan,4.75
+5633,2026-03-29,sedan,94,6th October,4.77
+5634,2026-02-16,van,16,Obour,4.95
+5635,2026-03-24,sedan,26,6th October,4.46
+5636,2026-04-03,van,49,Helwan,4.48
+5637,2026-07-01,hatchback,80,Heliopolis,4.37
+5638,2026-02-23,sedan,16,Nasr City,4.62
+5639,2026-02-02,sedan,62,Helwan,4.65
+5640,2026-02-05,sedan,115,Downtown,4.74
+5641,2026-02-07,sedan,87,Ramses,4.39
+5642,2026-03-21,sedan,100,Badr City,
+5643,2026-02-17,hatchback,31,Shubra,4.61
+5644,2026-03-26,hatchback,33,New Cairo,
+5645,2026-03-19,sedan,47,Shubra,4.53
+5646,2026-02-09,sedan,81,Zamalek,4.82
+5647,2026-03-06,hatchback,15,Shubra,4.6
+5648,2026-04-12,sedan,34,New Cairo,
+5649,2026-03-17,sedan,30,Shubra,
+5650,2026-03-14,hatchback,53,Ramses,4.51
+5651,2026-04-09,sedan,55,Shorouk,4.39
+5652,2026-06-27,hatchback,56,Ramses,4.54
+5653,2026-04-29,hatchback,6,Downtown,4.55
+5654,2026-03-30,sedan,23,Khanka,4.31
+5655,2026-03-27,sedan,49,Ramses,4.42
+5656,2026-04-11,van,41,Badr City,
+5657,2026-01-27,sedan,20,Shubra,
+5658,2026-02-03,sedan,43,Ramses,4.71
+5659,2026-03-28,sedan,35,Maadi,4.31
+5660,2026-02-21,hatchback,19,Maadi,
+5661,2026-04-23,van,24,Nasr City,
+5662,2026-02-23,hatchback,95,Dokki,4.68
+5663,2026-02-06,van,19,Tora,4.82
+5664,2026-02-12,sedan,74,Cairo Airport,4.65
+5665,2026-03-18,sedan,49,Badr City,4.73
+5666,2026-02-02,hatchback,26,Abdeen,4.49
+5667,2026-04-17,van,17,Cairo Airport,4.24
+5668,2026-02-23,sedan,48,Helwan,4.38
+5669,2026-03-15,sedan,15,Nasr City,4.71
+5670,2026-02-24,sedan,45,Shubra,4.62
+5671,2026-01-27,sedan,40,Abdeen,4.22
+5672,2026-02-01,sedan,40,Madinaty,
+5673,2026-03-16,hatchback,33,Madinaty,4.61
+5674,2026-03-28,van,18,Agouza,4.58
+5675,2026-01-31,sedan,80,Nasr City,4.27
+5676,2026-04-12,sedan,34,Zamalek,
+5677,2026-02-05,sedan,60,Dokki,4.7
+5678,2026-02-09,van,27,Shubra,4.38
+5679,2026-02-06,sedan,28,Madinaty,4.52
+5680,2026-03-15,hatchback,37,Agouza,4.68
+5681,2026-02-10,sedan,14,Badr City,4.47
+5682,2026-03-14,hatchback,2,Ramses,4.33
+5683,2026-05-20,sedan,16,New Cairo,4.83
+5684,2026-04-11,sedan,10,Obour,4.67
+5685,2026-03-07,sedan,15,Obour,4.41
+5686,2026-04-22,sedan,19,Ramses,4.46
+5687,2026-02-03,sedan,61,Maadi,4.48
+5688,2026-04-13,sedan,3,Dokki,4.39
+5689,2026-03-17,hatchback,26,Downtown,4.67
+5690,2026-07-04,sedan,5,Maadi,4.42
+5691,2026-03-25,hatchback,98,Shubra,
+5692,2026-03-23,sedan,12,Cairo Airport,
+5693,2026-04-21,hatchback,8,Badr City,4.36
+5694,2026-02-12,sedan,68,Garden City,4.78
+5695,2026-01-28,sedan,29,Nasr City,4.41
+5696,2026-03-17,van,59,Madinaty,4.48
+5697,2026-03-27,sedan,26,Obour,4.5
+5698,2026-02-27,hatchback,29,Garden City,4.76
+5699,2026-02-07,hatchback,40,Nasr City,
+5700,2026-02-16,sedan,20,Madinaty,4.71
+5701,2026-07-01,hatchback,38,Obour,4.79
+5702,2026-03-31,sedan,16,Obour,4.53
+5703,2026-02-13,sedan,33,Nasr City,4.7
+5704,2026-04-01,sedan,32,6th October,4.84
+5705,2026-02-21,sedan,11,Downtown,4.17
+5706,2026-03-01,sedan,14,Obour,
+5707,2026-03-06,sedan,34,Zamalek,4.29
+5708,2026-03-10,van,21,Heliopolis,4.54
+5709,2026-02-26,hatchback,91,Obour,4.49
+5710,2026-03-18,hatchback,23,Ramses,4.6
+5711,2026-03-22,sedan,47,Downtown,
+5712,2026-04-22,sedan,16,Ramses,4.51
+5713,2026-03-22,sedan,28,Mohandessin,4.65
+5714,2026-01-25,sedan,26,Abdeen,4.47
+5715,2026-02-14,hatchback,40,Mohandessin,4.27
+5716,2026-04-05,sedan,7,Zamalek,4.65
+5717,2026-02-27,hatchback,44,Sheikh Zayed,
+5718,2026-04-04,sedan,5,Abdeen,4.44
+5719,2026-02-25,sedan,19,Downtown,4.51
+5720,2026-03-22,sedan,25,Shubra,4.33
+5721,2026-04-10,van,48,Abdeen,4.85
+5722,2026-04-03,van,28,Zamalek,4.62
+5723,2026-02-05,hatchback,59,Mohandessin,4.34
+5724,2026-03-12,hatchback,10,Maadi,
+5725,2026-02-26,hatchback,33,New Cairo,
+5726,2026-03-20,sedan,38,Garden City,4.35
+5727,2026-04-24,sedan,9,Downtown,4.37
+5728,2026-04-06,sedan,67,Qalyub,4.42
+5729,2026-02-06,hatchback,45,Agouza,4.26
+5730,2026-04-10,sedan,13,Madinaty,
+5731,2026-01-26,sedan,76,Helwan,
+5732,2026-02-09,hatchback,56,Qalyub,
+5733,2026-01-30,sedan,35,Maadi,4.64
+5734,2026-03-03,sedan,39,Dokki,4.41
+5735,2026-02-25,van,23,Obour,4.79
+5736,2025-12-28,hatchback,110,Heliopolis,4.51
+5737,2026-02-05,sedan,36,Sheikh Zayed,4.57
+5738,2026-04-21,sedan,27,Cairo Airport,4.72
+5739,2026-02-09,sedan,4,Downtown,4.28
+5740,2026-03-10,sedan,41,Mohandessin,4.61
+5741,2026-03-31,sedan,90,Qalyub,4.33
+5742,2026-03-21,sedan,11,Cairo Airport,4.78
+5743,2026-01-21,hatchback,37,6th October,4.35
+5744,2026-03-17,sedan,16,Heliopolis,4.44
+5745,2026-07-04,hatchback,39,Zamalek,4.59
+5746,2026-02-24,sedan,34,6th October,4.63
+5747,2026-02-07,hatchback,67,Badr City,4.45
+5748,2026-03-05,sedan,36,Sheikh Zayed,4.61
+5749,2026-01-11,sedan,69,Dokki,
+5750,2026-05-16,hatchback,64,Abdeen,4.23
+5751,2026-07-31,sedan,26,Downtown,4.34
+5752,2026-03-21,sedan,12,Downtown,4.47
+5753,2026-04-02,sedan,16,Agouza,4.89
+5754,2026-02-18,sedan,23,Sheikh Zayed,
+5755,2026-03-01,van,29,Dokki,4.82
+5756,2026-03-29,hatchback,30,Cairo Airport,4.7
+5757,2026-08-02,sedan,15,Madinaty,4.43
+5758,2026-03-14,sedan,47,Mohandessin,
+5759,2026-04-16,sedan,38,Abdeen,4.52
+5760,2026-02-18,hatchback,15,Shubra,4.45
+5761,2026-03-23,hatchback,9,Heliopolis,4.59
+5762,2026-04-08,sedan,45,Agouza,4.29
+5763,2026-02-28,hatchback,32,Sheikh Zayed,4.34
+5764,2026-02-27,van,15,Zamalek,4.58
+5765,2026-01-29,sedan,42,Downtown,4.58
+5766,2026-03-20,sedan,79,Dokki,4.56
+5767,2026-02-08,sedan,22,6th October,4.82
+5768,2026-04-11,sedan,58,Nasr City,4.58
+5769,2026-05-16,sedan,17,Abdeen,4.32
+5770,2026-04-08,sedan,28,Maadi,4.68
+5771,2026-02-08,hatchback,36,Shorouk,4.4
+5772,2026-03-08,van,32,Zamalek,4.41
+5773,2026-02-02,sedan,20,Downtown,5.0
+5774,2026-02-03,hatchback,23,Madinaty,4.91
+5775,2026-02-06,hatchback,100,Dokki,4.24
+5776,2026-03-18,van,53,Nasr City,4.34
+5777,2026-03-11,van,45,Helwan,4.51
+5778,2026-02-14,sedan,30,Qalyub,4.49
+5779,2026-03-11,hatchback,39,Agouza,4.55
+5780,2026-02-17,sedan,70,Abdeen,4.59
+5781,2026-03-13,hatchback,31,Downtown,
+5782,2026-03-01,sedan,29,Abdeen,4.86
+5783,2026-03-07,sedan,55,Sheikh Zayed,4.6
+5784,2026-02-06,van,64,Agouza,4.66
+5785,2026-04-07,sedan,35,Shubra,4.81
+5786,2026-03-30,sedan,34,Obour,4.45
+5787,2026-03-07,hatchback,13,Abdeen,4.49
+5788,2026-06-30,sedan,34,Shubra,4.8
+5789,2026-04-07,sedan,20,New Cairo,4.66
+5790,2026-02-11,sedan,20,Madinaty,4.77
+5791,2026-01-19,sedan,45,Badr City,
+5792,2026-04-07,hatchback,20,Madinaty,
+5793,2026-01-27,hatchback,33,Abdeen,
+5794,2026-02-19,hatchback,13,Dokki,
+5795,2026-03-18,sedan,7,Madinaty,4.79
+5796,2026-02-14,sedan,24,Abdeen,4.35
+5797,2026-03-25,sedan,19,6th October,4.19
+5798,2026-03-13,sedan,8,Zamalek,
+5799,2026-04-12,sedan,18,Badr City,
+5800,2026-07-10,sedan,38,Sheikh Zayed,4.57
+5801,2026-01-31,sedan,30,Garden City,4.43
+5802,2026-03-01,sedan,64,Ramses,4.39
+5803,2026-04-09,sedan,19,Garden City,4.58
+5804,2026-01-22,sedan,94,Shorouk,4.51
+5805,2026-03-27,sedan,24,Mohandessin,4.44
+5806,2026-02-15,sedan,54,Heliopolis,4.31
+5807,2026-01-23,hatchback,72,Garden City,
+5808,2026-04-16,sedan,28,Madinaty,
+5809,2026-02-08,hatchback,68,New Cairo,4.71
+5810,2026-02-05,hatchback,34,Nasr City,4.54
+5811,2026-01-21,sedan,45,Agouza,4.88
+5812,2026-02-11,hatchback,35,Obour,4.59
+5813,2026-04-07,sedan,21,Cairo Airport,4.46
+5814,2026-02-19,hatchback,45,Khanka,4.74
+5815,2026-03-24,sedan,39,New Cairo,
+5816,2026-03-29,sedan,48,Mohandessin,
+5817,2026-02-10,sedan,39,Nasr City,
+5818,2026-03-09,sedan,21,Shorouk,
+5819,2026-02-23,van,21,Shubra,4.55
+5820,2026-03-23,hatchback,46,Downtown,4.75
+5821,2026-03-28,sedan,16,Shorouk,4.54
+5822,2026-01-29,hatchback,35,Sheikh Zayed,4.5
+5823,2026-02-02,sedan,78,Garden City,4.6
+5824,2026-03-10,sedan,106,Zamalek,4.36
+5825,2026-05-25,sedan,11,Mohandessin,
+5826,2026-06-30,van,21,Nasr City,4.32
+5827,2026-02-05,sedan,80,Agouza,4.48
+5828,2026-02-15,sedan,33,Shubra,4.25
+5829,2026-04-04,sedan,41,Ramses,4.69
+5830,2026-02-17,sedan,19,Helwan,4.51
+5831,2026-04-01,sedan,25,Mohandessin,4.42
+5832,2026-03-26,van,30,Shubra,4.66
+5833,2026-02-24,sedan,17,Abdeen,4.26
+5834,2026-04-01,sedan,15,Ramses,4.79
+5835,2026-01-30,sedan,38,Shubra,4.42
+5836,2026-02-15,sedan,60,Mohandessin,4.65
+5837,2026-03-25,sedan,14,6th October,
+5838,2026-02-01,sedan,18,Downtown,4.7
+5839,2026-03-27,sedan,52,6th October,4.19
+5840,2026-02-07,sedan,15,Zamalek,
+5841,2026-02-03,sedan,39,Shubra,4.89
+5842,2026-02-26,hatchback,15,Badr City,
+5843,2026-01-30,sedan,25,Shubra,4.43
+5844,2026-03-01,sedan,23,Maadi,4.79
+5845,2026-01-28,sedan,41,Nasr City,4.64
+5846,2026-03-02,van,139,Shubra,4.49
+5847,2026-03-04,hatchback,39,Mohandessin,4.83
+5848,2026-02-23,van,30,Downtown,4.63
+5849,2026-03-16,sedan,28,Helwan,4.53
+5850,2026-01-24,sedan,80,Madinaty,4.67
+5851,2026-02-27,van,49,Abdeen,4.53
+5852,2026-01-26,sedan,63,Nasr City,
+5853,2026-03-04,sedan,35,Nasr City,4.44
+5854,2026-04-19,sedan,35,Khanka,4.73
+5855,2026-02-09,hatchback,38,Cairo Airport,4.62
+5856,2026-03-18,hatchback,20,Shubra,
+5857,2026-03-10,sedan,32,Abdeen,4.53
+5858,2026-02-15,sedan,53,Madinaty,4.36
+5859,2026-02-05,sedan,10,Agouza,4.47
+5860,2026-03-10,hatchback,78,Garden City,4.52
+5861,2026-04-05,sedan,73,Maadi,4.65
+5862,2026-03-26,hatchback,12,Shorouk,
+5863,2026-02-13,sedan,27,Mohandessin,4.7
+5864,2026-03-05,sedan,70,Madinaty,4.79
+5865,2026-04-04,hatchback,11,Sheikh Zayed,4.77
+5866,2026-02-04,sedan,12,Downtown,4.83
+5867,2026-02-23,sedan,33,Downtown,4.82
+5868,2026-04-10,sedan,20,6th October,3.93
+5869,2026-03-05,hatchback,73,Nasr City,4.9
+5870,2026-04-15,sedan,17,6th October,4.57
+5871,2026-08-10,sedan,50,Garden City,4.65
+5872,2026-01-13,hatchback,71,Khanka,
+5873,2026-03-14,van,71,Maadi,4.54
+5874,2026-02-03,hatchback,4,Zamalek,4.46
+5875,2026-04-19,van,23,Tora,4.77
+5876,2026-02-20,sedan,45,Qalyub,4.42
+5877,2026-02-03,sedan,112,Obour,4.59
+5878,2026-02-28,hatchback,17,Agouza,4.44
+5879,2026-03-23,sedan,77,Tora,4.63
+5880,2026-02-24,sedan,32,Abdeen,4.69
+5881,2026-03-03,van,24,Mohandessin,4.37
+5882,2026-02-13,van,71,New Cairo,4.02
+5883,2026-04-21,hatchback,8,Maadi,4.71
+5884,2026-03-18,sedan,23,Downtown,4.27
+5885,2026-01-17,sedan,110,Tora,4.36
+5886,2026-03-09,sedan,4,Obour,4.48
+5887,2026-04-12,sedan,14,Heliopolis,4.74
+5888,2026-03-25,sedan,67,Nasr City,4.79
+5889,2026-03-02,sedan,8,Shubra,4.78
+5890,2026-04-01,hatchback,14,Downtown,4.89
+5891,2026-04-11,sedan,10,Cairo Airport,4.59
+5892,2026-02-18,sedan,48,Mohandessin,4.53
+5893,2026-06-24,sedan,46,Cairo Airport,4.85
+5894,2026-01-12,van,74,Ramses,4.66
+5895,2026-04-09,sedan,54,Downtown,4.72
+5896,2025-12-27,van,140,Shubra,4.6
+5897,2026-02-23,sedan,81,Abdeen,4.24
+5898,2026-02-01,hatchback,75,Helwan,4.61
+5899,2026-03-07,sedan,44,Shorouk,4.68
+5900,2026-04-19,sedan,27,Dokki,4.37
+5901,2026-03-03,hatchback,44,Maadi,
+5902,2026-01-25,sedan,63,Downtown,4.33
+5903,2026-02-04,sedan,25,Heliopolis,4.61
+5904,2026-02-09,sedan,53,Garden City,4.67
+5905,2026-04-13,sedan,49,Obour,4.62
+5906,2026-01-20,sedan,73,Madinaty,4.85
+5907,2026-03-30,sedan,19,Mohandessin,4.61
+5908,2026-04-15,sedan,39,Shubra,4.36
+5909,2026-03-13,sedan,38,Agouza,4.75
+5910,2026-04-11,sedan,23,Abdeen,
+5911,2026-01-31,van,53,Garden City,4.68
+5912,2026-01-20,sedan,63,New Cairo,4.75
+5913,2026-04-02,sedan,48,Downtown,
+5914,2026-02-21,hatchback,10,Shubra,4.58
+5915,2026-03-03,hatchback,45,Nasr City,
+5916,2026-04-14,sedan,52,Maadi,4.45
+5917,2026-01-30,sedan,18,Shubra,4.49
+5918,2026-03-16,sedan,41,Helwan,4.49
+5919,2026-03-09,hatchback,23,Nasr City,4.51
+5920,2026-02-17,hatchback,17,Sheikh Zayed,
+5921,2026-02-22,hatchback,51,Downtown,4.92
+5922,2026-02-03,hatchback,13,Garden City,4.85
+5923,2026-02-15,van,37,Heliopolis,4.82
+5924,2026-01-25,sedan,55,Shubra,4.98
+5925,2026-04-16,sedan,43,Downtown,
+5926,2026-03-16,sedan,3,Madinaty,4.55
+5927,2026-01-28,hatchback,20,Abdeen,4.73
+5928,2026-03-27,sedan,62,Ramses,4.37
+5929,2026-03-02,hatchback,38,Abdeen,4.77
+5930,2026-01-17,sedan,93,Qalyub,4.29
+5931,2026-03-20,van,28,Downtown,4.59
+5932,2026-03-03,sedan,15,Shubra,4.46
+5933,2026-01-24,sedan,108,Maadi,4.57
+5934,2026-02-16,sedan,41,Maadi,4.52
+5935,2026-01-14,hatchback,56,Cairo Airport,4.74
+5936,2026-04-19,hatchback,11,Shubra,4.72
+5937,2026-04-01,sedan,34,Khanka,4.52
+5938,2026-02-05,hatchback,29,Ramses,
+5939,2026-02-11,van,32,Mohandessin,4.61
+5940,2026-03-02,sedan,76,Heliopolis,4.39
+5941,2026-04-19,sedan,2,Heliopolis,
+5942,2026-03-18,van,15,Downtown,4.23
+5943,2026-03-27,sedan,28,Agouza,4.69
+5944,2026-01-17,hatchback,61,Heliopolis,4.37
+5945,2026-03-17,sedan,47,Zamalek,4.37
+5946,2026-03-02,sedan,12,Sheikh Zayed,4.66
+5947,2026-04-20,hatchback,15,Shubra,4.32
+5948,2026-03-22,van,8,Shorouk,4.59
+5949,2026-02-04,sedan,43,Maadi,4.68
+5950,2026-02-12,sedan,59,Garden City,
+5951,2026-02-10,sedan,140,Obour,4.23
+5952,2026-02-15,hatchback,95,Dokki,4.42
+5953,2026-04-26,van,3,Shorouk,4.59
+5954,2026-02-01,sedan,2,Helwan,4.9
+5955,2026-05-05,hatchback,86,Maadi,4.44
+5956,2026-04-22,van,14,Downtown,4.53
+5957,2026-03-06,hatchback,62,Sheikh Zayed,
+5958,2026-04-14,van,26,Garden City,4.28
+5959,2026-02-07,sedan,59,Downtown,
+5960,2026-02-19,hatchback,110,Dokki,4.47
+5961,2026-03-21,sedan,24,Dokki,4.55
+5962,2026-02-04,hatchback,13,Sheikh Zayed,4.57
+5963,2026-04-11,hatchback,21,Zamalek,4.38
+5964,2026-05-01,sedan,79,Shubra,4.41
+5965,2026-03-20,sedan,32,Madinaty,
+5966,2026-01-29,hatchback,17,Madinaty,4.54
+5967,2026-03-18,sedan,46,Shubra,
+5968,2026-03-12,sedan,21,Agouza,4.61
+5969,2026-05-22,van,25,Shubra,4.56
+5970,2026-04-04,sedan,34,Obour,4.94
+5971,2026-04-12,hatchback,52,Madinaty,4.65
+5972,2026-03-25,sedan,24,Mohandessin,4.3
+5973,2026-03-14,sedan,23,Nasr City,4.41
+5974,2026-07-31,sedan,7,Agouza,4.38
+5975,2026-02-23,sedan,24,Obour,4.63
+5976,2026-04-03,hatchback,22,Ramses,4.43
+5977,2026-02-05,hatchback,87,Sheikh Zayed,4.62
+5978,2026-03-19,sedan,6,Khanka,4.5
+5979,2026-02-13,van,115,Abdeen,4.64
+5980,2026-04-21,hatchback,29,Helwan,4.26
+5981,2026-03-09,hatchback,22,Mohandessin,4.36
+5982,2026-02-02,sedan,66,New Cairo,4.61
+5983,2026-02-09,sedan,54,Shubra,4.25
+5984,2026-03-29,sedan,72,6th October,4.4
+5985,2026-03-24,sedan,51,Garden City,4.73
+5986,2026-02-15,sedan,14,Helwan,4.39
+5987,2026-06-07,sedan,36,Nasr City,4.88
+5988,2026-01-28,sedan,39,Mohandessin,4.24
+5989,2026-04-03,hatchback,57,Abdeen,4.83
+5990,2026-08-07,sedan,15,Madinaty,4.62
+5991,2026-01-30,sedan,25,Ramses,
+5992,2026-02-05,sedan,26,Khanka,4.55
+5993,2026-06-24,sedan,47,Helwan,4.34
+5994,2026-01-11,sedan,115,6th October,4.33
+5995,2026-02-18,sedan,11,Sheikh Zayed,4.86
+5996,2026-01-24,sedan,73,Maadi,4.69
+5997,2026-03-25,sedan,15,Cairo Airport,4.62
+5998,2026-07-10,sedan,86,Qalyub,4.65
+5999,2026-02-22,sedan,14,Abdeen,
+6000,2026-02-21,sedan,16,Shorouk,4.36
+6001,2026-02-07,sedan,55,Nasr City,4.56
+6002,2026-02-11,sedan,65,Ramses,4.54
+6003,2026-02-26,hatchback,115,Heliopolis,5.0
+6004,2026-03-29,sedan,42,Agouza,
+6005,2026-03-09,sedan,43,Shubra,4.6
+6006,2026-03-08,sedan,61,New Cairo,4.68
+6007,2026-05-07,sedan,8,Obour,4.42
+6008,2026-01-25,hatchback,47,Heliopolis,4.38
+6009,2026-04-11,hatchback,6,Helwan,4.75
+6010,2026-02-06,sedan,50,Zamalek,
+6011,2026-02-28,hatchback,63,Maadi,4.46
+6012,2026-03-05,sedan,31,Abdeen,
+6013,2026-07-26,sedan,12,Agouza,4.63
+6014,2026-04-01,sedan,55,Agouza,4.52
+6015,2026-06-27,sedan,56,Abdeen,4.72
+6016,2026-02-24,van,22,Nasr City,
+6017,2026-04-12,sedan,42,Khanka,4.42
+6018,2026-03-15,sedan,27,Agouza,4.64
+6019,2026-04-01,sedan,20,Mohandessin,4.48
+6020,2026-01-30,sedan,27,Nasr City,4.33
+6021,2026-01-19,sedan,60,6th October,4.31
+6022,2026-03-12,sedan,44,Cairo Airport,4.94
+6023,2026-02-23,sedan,41,Nasr City,4.45
+6024,2026-06-04,hatchback,12,New Cairo,
+6025,2026-06-11,hatchback,35,Ramses,4.54
+6026,2026-04-01,sedan,31,Dokki,4.64
+6027,2026-08-02,sedan,25,Garden City,4.56
+6028,2026-02-28,van,7,Shubra,5.0
+6029,2026-03-28,sedan,29,6th October,4.63
+6030,2026-06-24,sedan,31,Cairo Airport,4.84
+6031,2026-02-06,sedan,26,Sheikh Zayed,
+6032,2026-04-07,hatchback,8,Cairo Airport,4.52
+6033,2026-02-10,van,8,Shubra,4.31
+6034,2026-02-23,van,14,Agouza,
+6035,2026-07-14,sedan,52,Cairo Airport,4.65
+6036,2026-03-19,hatchback,86,Mohandessin,4.49
+6037,2026-03-09,van,17,Abdeen,
+6038,2026-02-25,hatchback,23,Nasr City,
+6039,2026-01-14,sedan,95,Shubra,
+6040,2026-03-01,hatchback,21,Sheikh Zayed,4.41
+6041,2026-02-17,sedan,28,Ramses,4.43
+6042,2026-03-04,sedan,31,Dokki,
+6043,2026-03-05,hatchback,45,Ramses,4.5
+6044,2026-04-15,sedan,40,Madinaty,4.33
+6045,2026-03-05,sedan,53,Maadi,
+6046,2026-03-03,sedan,27,Maadi,4.45
+6047,2026-03-27,van,41,Tora,4.45
+6048,2026-04-15,sedan,42,Maadi,4.43
+6049,2026-03-15,sedan,41,New Cairo,
+6050,2026-04-03,sedan,23,Downtown,4.85
+6051,2026-03-04,sedan,27,Abdeen,4.72
+6052,2026-03-30,sedan,23,Ramses,4.71
+6053,2026-01-29,hatchback,53,Heliopolis,
+6054,2026-04-01,hatchback,49,Ramses,4.66
+6055,2026-04-06,sedan,26,Heliopolis,4.33
+6056,2026-03-22,sedan,25,Abdeen,4.59
+6057,2026-06-01,hatchback,49,Obour,4.56
+6058,2026-02-11,sedan,41,Mohandessin,4.16
+6059,2026-04-11,hatchback,15,Maadi,4.33
+6060,2026-07-04,hatchback,18,New Cairo,4.3
+6061,2026-02-27,hatchback,90,Cairo Airport,4.42
+6062,2026-04-10,sedan,13,Downtown,4.52
+6063,2026-03-29,sedan,46,Khanka,4.58
+6064,2026-02-05,sedan,90,Shubra,4.81
+6065,2026-07-05,hatchback,48,Zamalek,4.45
+6066,2026-01-21,van,64,Dokki,4.86
+6067,2026-03-27,sedan,12,Tora,4.51
+6068,2026-04-27,hatchback,8,Mohandessin,4.55
+6069,2026-08-06,sedan,16,Agouza,4.41
+6070,2026-03-21,sedan,48,Agouza,4.57
+6071,2026-02-25,sedan,82,6th October,4.81
+6072,2026-01-29,hatchback,33,Badr City,4.18
+6073,2026-02-03,sedan,19,Qalyub,4.64
+6074,2026-02-28,hatchback,28,Abdeen,4.16
+6075,2026-03-10,sedan,27,Shorouk,4.28
+6076,2026-01-23,hatchback,80,Shubra,
+6077,2026-03-29,sedan,4,Cairo Airport,4.71
+6078,2026-02-26,hatchback,54,Heliopolis,
+6079,2026-02-19,van,32,Shubra,4.72
+6080,2026-03-15,sedan,45,Shorouk,4.69
+6081,2026-06-15,sedan,117,Ramses,4.72
+6082,2026-02-19,sedan,47,Dokki,4.7
+6083,2026-02-17,sedan,16,Ramses,4.29
+6084,2025-12-23,sedan,123,6th October,4.55
+6085,2026-04-12,van,33,Abdeen,4.4
+6086,2026-03-06,sedan,49,Obour,4.61
+6087,2026-03-05,sedan,50,Madinaty,4.61
+6088,2026-01-20,sedan,54,Agouza,4.39
+6089,2026-04-06,hatchback,44,6th October,
+6090,2026-02-26,hatchback,7,Shubra,4.8
+6091,2026-03-15,hatchback,31,Dokki,4.11
+6092,2026-04-13,sedan,53,New Cairo,4.28
+6093,2026-01-21,sedan,81,6th October,4.39
+6094,2026-04-07,sedan,35,Shorouk,
+6095,2026-04-22,sedan,21,Garden City,
+6096,2026-02-15,van,57,Heliopolis,4.54
+6097,2026-02-25,sedan,14,Khanka,
+6098,2026-02-15,hatchback,43,Shubra,4.38
+6099,2026-03-02,sedan,36,Obour,4.21
+6100,2026-02-09,sedan,41,Ramses,4.25
+6101,2026-03-31,sedan,48,Madinaty,4.4
+6102,2026-06-18,hatchback,37,Abdeen,4.68
+6103,2026-01-21,hatchback,96,Shorouk,4.79
+6104,2026-06-20,sedan,43,Agouza,4.4
+6105,2026-07-02,hatchback,51,New Cairo,4.7
+6106,2026-01-31,sedan,20,Heliopolis,4.54
+6107,2026-02-18,hatchback,58,Heliopolis,4.49
+6108,2026-03-23,hatchback,28,Maadi,4.34
+6109,2026-04-07,sedan,56,Heliopolis,4.48
+6110,2026-03-07,sedan,6,Agouza,4.65
+6111,2026-02-08,sedan,50,Zamalek,4.45
+6112,2026-02-06,sedan,45,Khanka,4.56
+6113,2026-04-16,hatchback,46,Nasr City,4.48
+6114,2026-02-15,sedan,8,Obour,3.98
+6115,2026-03-08,van,21,Agouza,4.74
+6116,2026-04-15,sedan,22,Shorouk,4.39
+6117,2026-02-11,sedan,21,Helwan,4.3
+6118,2026-03-20,van,51,Abdeen,4.34
+6119,2026-04-05,sedan,8,Dokki,4.43
+6120,2026-02-18,sedan,59,Mohandessin,5.0
+6121,2026-02-01,hatchback,12,Tora,4.59
+6122,2026-02-17,sedan,58,6th October,4.48
+6123,2026-04-01,sedan,37,Abdeen,4.74
+6124,2026-01-20,sedan,51,Cairo Airport,
+6125,2026-07-14,sedan,42,Nasr City,4.77
+6126,2026-05-20,hatchback,12,Zamalek,4.42
+6127,2026-02-06,sedan,17,Qalyub,4.38
+6128,2026-04-03,hatchback,78,Shorouk,4.52
+6129,2026-01-16,hatchback,61,Downtown,4.49
+6130,2026-01-21,sedan,68,Tora,4.57
+6131,2026-04-16,sedan,39,New Cairo,4.65
+6132,2026-02-17,hatchback,16,6th October,4.72
+6133,2026-02-16,sedan,34,Mohandessin,4.31
+6134,2026-06-11,hatchback,36,6th October,4.6
+6135,2026-02-11,sedan,21,Heliopolis,4.84
+6136,2026-03-31,van,14,Khanka,4.7
+6137,2026-03-11,sedan,21,6th October,4.62
+6138,2026-04-16,sedan,27,Shorouk,
+6139,2026-05-22,hatchback,46,Agouza,4.44
+6140,2026-02-04,hatchback,13,Downtown,4.83
+6141,2026-04-12,sedan,49,Sheikh Zayed,4.46
+6142,2026-03-07,sedan,40,Cairo Airport,4.85
+6143,2026-03-05,sedan,31,6th October,4.41
+6144,2026-02-24,sedan,17,Heliopolis,
+6145,2026-02-04,sedan,44,Downtown,4.5
+6146,2026-02-28,hatchback,60,Heliopolis,4.77
+6147,2026-03-12,sedan,18,Dokki,4.55
+6148,2026-01-17,hatchback,75,Khanka,4.57
+6149,2026-05-18,hatchback,18,Shubra,4.37
+6150,2026-01-30,sedan,11,Nasr City,4.79
+6151,2026-03-19,hatchback,34,Madinaty,
+6152,2026-02-03,sedan,49,Qalyub,4.65
+6153,2026-01-12,van,128,Garden City,4.61
+6154,2026-04-07,van,19,New Cairo,4.7
+6155,2026-02-01,sedan,18,Helwan,4.52
+6156,2026-03-23,hatchback,72,Heliopolis,4.61
+6157,2026-02-26,van,15,Agouza,4.62
+6158,2026-04-21,sedan,6,Qalyub,
+6159,2026-04-19,sedan,27,Agouza,4.78
+6160,2026-03-13,sedan,10,Agouza,4.83
+6161,2026-04-15,sedan,46,Shubra,
+6162,2026-01-31,hatchback,22,Downtown,4.77
+6163,2026-03-07,van,21,Agouza,
+6164,2026-04-18,van,19,Helwan,4.7
+6165,2026-04-21,sedan,27,Agouza,4.69
+6166,2026-05-29,sedan,59,Ramses,4.17
+6167,2026-02-21,sedan,5,Helwan,4.76
+6168,2026-02-17,sedan,54,Nasr City,4.08
+6169,2026-04-28,hatchback,5,Qalyub,4.47
+6170,2026-01-30,sedan,6,Downtown,
+6171,2026-04-08,sedan,52,Shubra,4.56
+6172,2026-03-05,sedan,39,Shubra,4.65
+6173,2026-01-22,sedan,34,Abdeen,4.5
+6174,2026-03-12,sedan,64,Shubra,4.18
+6175,2026-02-18,sedan,66,Abdeen,4.32
+6176,2026-06-22,van,71,Abdeen,
+6177,2026-03-27,van,51,Mohandessin,4.51
+6178,2026-01-25,sedan,80,Mohandessin,
+6179,2026-04-09,sedan,9,Mohandessin,4.66
+6180,2026-02-17,sedan,27,Sheikh Zayed,4.74
+6181,2026-03-30,sedan,53,Mohandessin,4.65
+6182,2026-02-06,sedan,34,Madinaty,4.77
+6183,2026-03-31,sedan,36,Madinaty,4.65
+6184,2026-03-23,hatchback,44,Tora,5.0
+6185,2026-03-03,sedan,45,Dokki,4.41
+6186,2026-02-25,hatchback,3,Qalyub,4.68
+6187,2026-01-20,sedan,55,Abdeen,4.78
+6188,2026-08-04,sedan,24,Dokki,4.37
+6189,2026-06-10,sedan,92,Ramses,4.57
+6190,2026-03-19,hatchback,52,Garden City,4.26
+6191,2026-02-02,sedan,40,Mohandessin,4.54
+6192,2026-02-16,sedan,31,Sheikh Zayed,4.38
+6193,2026-03-19,hatchback,45,Garden City,4.74
+6194,2026-03-26,hatchback,8,Abdeen,4.32
+6195,2026-02-14,hatchback,25,Nasr City,4.41
+6196,2026-03-02,hatchback,80,Shorouk,4.71
+6197,2026-03-10,sedan,71,Dokki,4.69
+6198,2026-04-11,van,22,Downtown,4.36
+6199,2026-03-03,hatchback,89,Maadi,4.2
+6200,2026-03-13,hatchback,17,Cairo Airport,4.52
+6201,2026-01-25,hatchback,26,Cairo Airport,4.48
+6202,2026-02-21,sedan,23,Downtown,4.54
+6203,2026-01-27,hatchback,15,Shubra,4.55
+6204,2026-03-22,sedan,53,Mohandessin,4.2
+6205,2026-03-15,van,8,Downtown,4.37
+6206,2026-03-22,sedan,107,Agouza,4.44
+6207,2026-02-17,hatchback,22,Shubra,4.27
+6208,2026-03-07,van,52,6th October,4.38
+6209,2026-03-13,hatchback,60,Helwan,
+6210,2026-03-14,hatchback,6,Obour,
+6211,2026-02-25,hatchback,35,Madinaty,4.68
+6212,2026-03-12,sedan,52,Abdeen,4.98
+6213,2026-02-03,sedan,24,Downtown,4.24
+6214,2026-02-07,sedan,64,Mohandessin,4.83
+6215,2026-01-30,hatchback,42,Cairo Airport,4.73
+6216,2026-08-05,hatchback,24,Ramses,4.53
+6217,2026-03-05,sedan,13,Madinaty,4.89
+6218,2026-03-01,hatchback,82,Dokki,4.54
+6219,2026-06-29,hatchback,39,Heliopolis,4.71
+6220,2026-04-05,sedan,26,Cairo Airport,4.47
+6221,2026-02-20,hatchback,40,Downtown,4.45
+6222,2026-02-22,hatchback,37,Abdeen,4.52
+6223,2026-02-16,sedan,44,Zamalek,4.71
+6224,2026-01-28,hatchback,28,Obour,4.53
+6225,2026-07-20,hatchback,3,Ramses,4.35
+6226,2026-02-03,hatchback,86,Khanka,4.24
+6227,2026-04-05,sedan,38,Qalyub,4.57
+6228,2026-02-27,sedan,44,Maadi,4.74
+6229,2026-06-27,sedan,21,Mohandessin,4.67
+6230,2026-04-07,sedan,69,Abdeen,4.86
+6231,2026-04-09,hatchback,44,Garden City,4.4
+6232,2026-03-09,hatchback,107,Garden City,4.73
+6233,2026-02-25,sedan,37,Shubra,4.2
+6234,2026-03-21,sedan,20,Mohandessin,4.65
+6235,2026-01-26,sedan,35,Shorouk,4.52
+6236,2026-04-25,sedan,3,Zamalek,
+6237,2026-04-07,sedan,25,Heliopolis,4.47
+6238,2026-03-31,sedan,45,Downtown,4.24
+6239,2026-01-15,van,64,Madinaty,
+6240,2026-04-02,sedan,34,Abdeen,4.66
+6241,2026-02-26,sedan,33,Nasr City,
+6242,2026-05-31,sedan,32,Obour,4.24
+6243,2026-03-01,sedan,14,Mohandessin,4.74
+6244,2026-04-12,hatchback,47,Shubra,
+6245,2026-02-17,sedan,35,Qalyub,4.58
+6246,2026-03-06,hatchback,62,Cairo Airport,4.61
+6247,2026-01-17,hatchback,51,Cairo Airport,4.51
+6248,2026-03-02,van,59,Mohandessin,4.9
+6249,2026-03-08,hatchback,33,Ramses,4.75
+6250,2026-03-03,sedan,23,Abdeen,4.54
+6251,2026-03-11,sedan,19,Downtown,
+6252,2026-03-04,sedan,55,Downtown,
+6253,2026-05-19,sedan,39,Tora,4.52
+6254,2026-03-28,van,43,Shubra,4.38
+6255,2026-04-09,sedan,9,Shubra,4.7
+6256,2026-02-27,sedan,68,6th October,4.39
+6257,2026-01-14,sedan,82,6th October,4.48
+6258,2026-03-13,sedan,23,6th October,4.69
+6259,2026-03-11,sedan,15,Agouza,
+6260,2026-04-15,sedan,29,Abdeen,
+6261,2026-04-12,hatchback,59,Shubra,4.64
+6262,2026-03-11,sedan,26,Downtown,
+6263,2026-04-09,hatchback,49,Zamalek,4.77
+6264,2026-02-20,sedan,26,Zamalek,4.78
+6265,2026-02-09,hatchback,54,Heliopolis,4.68
+6266,2026-04-06,van,44,Shubra,4.64
+6267,2026-01-10,van,71,Madinaty,4.65
+6268,2026-02-02,sedan,47,New Cairo,4.45
+6269,2026-02-23,sedan,23,Downtown,4.64
+6270,2026-03-08,sedan,54,Agouza,4.69
+6271,2026-02-17,sedan,47,Shubra,4.54
+6272,2026-01-21,sedan,52,Shubra,4.28
+6273,2026-02-19,sedan,15,Maadi,4.4
+6274,2026-02-12,sedan,44,Agouza,4.65
+6275,2026-04-06,sedan,8,Madinaty,4.53
+6276,2026-03-15,hatchback,59,Qalyub,4.55
+6277,2026-03-10,sedan,28,Agouza,4.41
+6278,2026-04-11,van,21,New Cairo,4.57
+6279,2026-03-23,sedan,51,Downtown,4.5
+6280,2026-03-25,van,67,Nasr City,4.46
+6281,2026-02-22,sedan,98,Mohandessin,4.71
+6282,2026-03-17,van,42,Agouza,4.83
+6283,2026-01-13,sedan,67,6th October,4.84
+6284,2026-03-15,sedan,53,Zamalek,4.47
+6285,2026-03-03,sedan,29,Maadi,4.59
+6286,2026-03-18,hatchback,63,Shorouk,
+6287,2026-04-18,sedan,32,Obour,4.4
+6288,2026-04-06,hatchback,46,Garden City,4.53
+6289,2026-04-13,sedan,42,Obour,4.68
+6290,2026-04-13,sedan,22,Nasr City,
+6291,2026-03-11,hatchback,10,Agouza,4.45
+6292,2026-03-12,van,24,Ramses,
+6293,2026-01-29,hatchback,83,Dokki,4.62
+6294,2026-03-21,sedan,57,Heliopolis,4.07
+6295,2026-02-25,sedan,25,Maadi,4.72
+6296,2026-06-15,sedan,13,Tora,4.71
+6297,2026-06-26,sedan,45,Agouza,4.55
+6298,2026-03-03,sedan,62,Mohandessin,4.41
+6299,2026-04-11,van,27,Zamalek,4.63
+6300,2026-03-01,sedan,6,Heliopolis,4.21
+6301,2026-03-27,sedan,66,Shorouk,4.43
+6302,2026-02-26,sedan,24,Heliopolis,
+6303,2026-03-22,hatchback,31,Heliopolis,4.51
+6304,2026-04-08,sedan,17,Nasr City,4.56
+6305,2026-03-06,hatchback,41,Heliopolis,4.71
+6306,2026-04-02,sedan,84,Garden City,4.49
+6307,2026-02-16,hatchback,26,Khanka,4.12
+6308,2026-01-10,sedan,74,Shubra,4.39
+6309,2026-02-03,van,45,Heliopolis,4.69
+6310,2026-02-14,hatchback,13,Garden City,4.51
+6311,2026-03-20,sedan,36,Shubra,
+6312,2026-03-13,sedan,45,Abdeen,4.44
+6313,2026-01-22,sedan,35,Mohandessin,4.38
+6314,2026-02-23,sedan,53,Obour,4.4
+6315,2026-03-02,hatchback,37,Nasr City,4.58
+6316,2026-04-15,hatchback,16,Zamalek,
+6317,2026-03-20,van,30,Garden City,4.12
+6318,2026-03-07,sedan,23,Cairo Airport,4.62
+6319,2026-03-18,sedan,20,Downtown,4.61
+6320,2026-06-15,van,56,Madinaty,
+6321,2026-05-31,hatchback,116,Shubra,
+6322,2026-01-18,hatchback,45,Obour,
+6323,2026-01-22,sedan,83,Khanka,
+6324,2026-03-01,sedan,4,Nasr City,4.36
+6325,2026-04-10,sedan,25,Mohandessin,4.49
+6326,2026-03-26,hatchback,103,6th October,4.42
+6327,2026-03-31,van,26,Shubra,4.43
+6328,2026-02-10,van,111,Dokki,
+6329,2026-06-23,hatchback,41,Obour,
+6330,2026-01-30,sedan,39,Helwan,4.48
+6331,2026-04-12,sedan,15,Garden City,4.53
+6332,2026-03-15,hatchback,26,Shubra,4.57
+6333,2026-02-14,hatchback,62,Nasr City,4.66
+6334,2026-02-22,sedan,16,Mohandessin,4.72
+6335,2026-03-08,sedan,75,Heliopolis,
+6336,2026-03-14,sedan,33,Downtown,4.13
+6337,2026-03-24,van,78,Agouza,4.62
+6338,2026-05-05,sedan,22,6th October,4.75
+6339,2026-02-23,hatchback,56,Garden City,4.43
+6340,2026-04-23,sedan,22,Agouza,4.53
+6341,2026-02-15,van,33,Obour,
+6342,2026-04-13,sedan,19,Nasr City,4.42
+6343,2026-03-31,sedan,24,Downtown,4.64
+6344,2026-06-28,sedan,26,Obour,4.4
+6345,2026-02-10,hatchback,13,Khanka,
+6346,2026-04-26,hatchback,2,Maadi,4.72
+6347,2026-04-12,sedan,2,Downtown,4.44
+6348,2026-01-29,sedan,18,Nasr City,4.68
+6349,2026-03-15,sedan,115,Ramses,4.36
+6350,2026-04-02,van,10,New Cairo,4.63
+6351,2026-02-24,hatchback,22,Nasr City,
+6352,2026-02-22,sedan,64,Downtown,4.56
+6353,2026-04-04,sedan,12,Abdeen,4.42
+6354,2026-04-10,van,60,Garden City,4.56
+6355,2026-01-10,sedan,101,Zamalek,
+6356,2026-02-17,sedan,18,Cairo Airport,4.6
+6357,2026-03-09,hatchback,70,Shorouk,5.0
+6358,2026-04-11,van,60,Obour,4.55
+6359,2026-04-10,van,36,Obour,4.4
+6360,2026-03-23,sedan,52,Badr City,4.48
+6361,2026-03-04,sedan,26,Mohandessin,4.84
+6362,2026-07-16,van,114,Mohandessin,5.0
+6363,2026-01-28,sedan,29,Abdeen,4.34
+6364,2026-08-03,hatchback,35,Shorouk,
+6365,2026-03-28,van,25,Dokki,4.52
+6366,2026-05-11,sedan,91,Mohandessin,4.89
+6367,2026-03-24,sedan,12,Heliopolis,4.48
+6368,2026-02-19,sedan,74,Khanka,
+6369,2026-03-20,sedan,72,Madinaty,
+6370,2026-06-18,van,21,Abdeen,4.47
+6371,2026-03-12,hatchback,49,Garden City,4.36
+6372,2026-07-14,van,36,Mohandessin,
+6373,2026-02-07,hatchback,96,Heliopolis,4.43
+6374,2026-01-30,van,21,New Cairo,4.49
+6375,2026-03-19,hatchback,33,Dokki,
+6376,2026-04-11,hatchback,49,Nasr City,4.36
+6377,2026-05-12,sedan,20,Obour,4.64
+6378,2026-03-22,sedan,19,Maadi,4.81
+6379,2026-08-01,hatchback,48,Mohandessin,4.99
+6380,2026-02-16,van,64,Downtown,
+6381,2026-02-18,hatchback,35,Helwan,4.45
+6382,2026-01-28,van,18,Tora,4.74
+6383,2026-03-09,hatchback,64,Khanka,4.43
+6384,2026-03-03,van,29,Obour,
+6385,2026-01-22,sedan,92,Agouza,
+6386,2026-02-19,hatchback,45,Downtown,4.45
+6387,2026-02-24,sedan,40,Badr City,5.0
+6388,2026-03-19,sedan,24,Sheikh Zayed,4.56
+6389,2026-03-29,van,28,Ramses,4.36
+6390,2026-02-07,sedan,27,Zamalek,4.47
+6391,2026-03-12,sedan,46,Shubra,4.49
+6392,2026-03-26,hatchback,37,Dokki,4.66
+6393,2026-02-23,sedan,72,Tora,4.77
+6394,2026-03-18,sedan,11,Nasr City,4.84
+6395,2026-05-10,sedan,50,Madinaty,
+6396,2026-03-23,hatchback,64,Abdeen,4.19
+6397,2026-04-26,hatchback,13,Dokki,4.79
+6398,2026-02-01,sedan,104,6th October,4.28
+6399,2026-04-07,hatchback,21,6th October,4.28
+6400,2026-04-21,sedan,17,Mohandessin,
+6401,2026-06-10,sedan,46,Dokki,
+6402,2026-04-16,sedan,11,Garden City,4.55
+6403,2026-03-20,hatchback,46,Downtown,
+6404,2026-02-15,hatchback,23,Nasr City,4.44
+6405,2026-03-28,hatchback,50,Helwan,4.76
+6406,2026-05-12,hatchback,11,Nasr City,4.49
+6407,2026-01-24,sedan,51,Qalyub,4.59
+6408,2026-03-17,sedan,19,Garden City,4.46
+6409,2026-04-22,hatchback,27,Obour,4.5
+6410,2026-04-03,sedan,25,Obour,4.53
+6411,2026-02-19,sedan,28,Badr City,4.68
+6412,2026-06-25,sedan,58,Ramses,4.4
+6413,2026-01-23,sedan,34,Maadi,4.46
+6414,2026-03-20,sedan,48,Shubra,4.4
+6415,2026-04-08,sedan,23,Obour,4.37
+6416,2026-07-24,hatchback,14,Garden City,4.8
+6417,2026-06-24,sedan,23,Maadi,4.38
+6418,2026-04-12,sedan,16,Maadi,4.27
+6419,2026-04-17,hatchback,31,Obour,4.56
+6420,2026-01-19,sedan,89,Maadi,4.52
+6421,2026-04-01,sedan,53,Garden City,4.53
+6422,2026-04-07,sedan,20,Nasr City,4.52
+6423,2026-04-18,sedan,38,Ramses,4.88
+6424,2026-02-13,sedan,14,Dokki,4.46
+6425,2026-04-17,sedan,14,6th October,4.44
+6426,2026-08-03,sedan,62,Khanka,4.89
+6427,2026-04-12,sedan,2,Abdeen,4.54
+6428,2026-03-09,sedan,21,Mohandessin,4.56
+6429,2026-03-18,sedan,27,Obour,4.66
+6430,2026-08-10,hatchback,60,Nasr City,
+6431,2026-02-07,sedan,82,Downtown,
+6432,2026-07-16,sedan,59,Sheikh Zayed,
+6433,2026-03-07,sedan,59,Heliopolis,4.01
+6434,2026-02-27,sedan,22,Zamalek,
+6435,2026-07-30,sedan,45,6th October,4.39
+6436,2026-08-05,sedan,61,Khanka,4.77
+6437,2026-03-28,hatchback,56,6th October,4.44
+6438,2026-02-02,sedan,7,Zamalek,4.66
+6439,2026-01-29,sedan,70,Shorouk,5.0
+6440,2026-01-26,sedan,59,Mohandessin,4.92
+6441,2026-04-05,sedan,26,6th October,4.28
+6442,2026-02-13,hatchback,17,Sheikh Zayed,4.3
+6443,2026-03-08,sedan,47,Garden City,
+6444,2026-03-08,van,54,Abdeen,4.58
+6445,2026-04-21,van,20,Agouza,4.61
+6446,2026-03-05,hatchback,33,Nasr City,
+6447,2026-07-08,hatchback,30,Badr City,4.46
+6448,2026-03-07,sedan,13,Obour,4.49
+6449,2026-03-18,sedan,37,Madinaty,
+6450,2026-06-09,sedan,69,6th October,4.78
+6451,2026-04-08,hatchback,27,Shubra,4.52
+6452,2026-03-24,sedan,17,Mohandessin,4.69
+6453,2026-02-13,hatchback,47,Shubra,4.29
+6454,2026-03-21,sedan,34,Badr City,4.64
+6455,2026-02-23,sedan,43,Garden City,4.96
+6456,2026-04-04,van,32,Zamalek,
+6457,2026-03-07,sedan,66,Zamalek,4.83
+6458,2026-04-25,van,1,Zamalek,4.56
+6459,2026-03-09,sedan,69,Shubra,4.8
+6460,2026-04-21,sedan,32,Shorouk,4.56
+6461,2026-02-19,hatchback,42,Sheikh Zayed,4.34
+6462,2026-03-17,sedan,10,Khanka,4.55
+6463,2026-04-05,hatchback,32,Dokki,4.45
+6464,2026-04-22,sedan,12,Shubra,
+6465,2026-07-27,sedan,50,Cairo Airport,4.22
+6466,2026-03-02,van,20,Agouza,4.52
+6467,2026-02-03,sedan,45,Badr City,4.73
+6468,2026-01-31,sedan,7,Heliopolis,4.19
+6469,2026-01-31,sedan,34,Maadi,4.82
+6470,2026-01-30,van,84,Sheikh Zayed,4.47
+6471,2026-04-09,sedan,20,Maadi,
+6472,2026-03-09,sedan,29,Abdeen,4.38
+6473,2026-05-11,sedan,22,Garden City,4.61
+6474,2026-03-14,hatchback,28,Heliopolis,4.31
+6475,2026-03-17,hatchback,52,6th October,4.97
+6476,2026-03-04,hatchback,17,Helwan,4.42
+6477,2026-02-15,sedan,36,Madinaty,4.59
+6478,2026-02-10,sedan,21,Madinaty,4.94
+6479,2026-04-07,hatchback,31,Agouza,4.51
+6480,2026-02-23,sedan,98,Shubra,4.69
+6481,2026-01-28,van,33,Maadi,4.59
+6482,2026-02-08,sedan,100,Shubra,4.74
+6483,2026-03-07,sedan,29,Heliopolis,4.76
+6484,2026-03-02,sedan,31,Madinaty,4.45
+6485,2026-05-31,sedan,40,Agouza,4.3
+6486,2026-03-26,hatchback,33,Mohandessin,4.65
+6487,2026-01-21,sedan,47,Khanka,4.77
+6488,2026-04-19,hatchback,26,Tora,4.36
+6489,2026-02-26,sedan,54,Nasr City,4.42
+6490,2026-03-17,hatchback,34,Downtown,4.88
+6491,2026-04-20,sedan,32,Obour,4.63
+6492,2026-03-24,hatchback,28,Garden City,4.64
+6493,2026-04-25,sedan,18,Ramses,
+6494,2026-03-31,sedan,8,6th October,4.76
+6495,2026-02-22,sedan,42,Shubra,4.59
+6496,2026-08-12,hatchback,31,Shubra,4.6
+6497,2026-06-27,hatchback,46,Heliopolis,4.67
+6498,2026-03-09,sedan,82,Agouza,4.28
+6499,2026-03-18,sedan,61,Shorouk,4.52
