@@ -1,0 +1,202 @@
+{
+  "team_id": "20236111",
+  "version": 11,
+  "self_reported_holdout_recall": null,
+  "join": {
+    "unmatched_before": 0.10735,
+    "unmatched_zones": [
+      "Heliopolis",
+      "Mohandessin"
+    ],
+    "fix": "replaced old zone names Heliopolis and Mohandessin with Heliopolis District and Mohandessin District using zones.csv"
+  },
+  "shift": {
+    "field": "est_fare",
+    "day_estimate": "2026-08-26"
+  },
+  "leakage": {
+    "columns_removed": [
+      "actual_trip_time_min",
+      "cancel_reason",
+      "driver_arrival_min",
+      "trip_rating"
+    ],
+    "single_feature_auc": {
+      "actual_trip_time_min": 1.0,
+      "cancel_reason": 1.0,
+      "driver_arrival_min": 1.0,
+      "trip_rating": 0.8508
+    }
+  },
+  "mnar": {
+    "weather_missing_share": 0.0536,
+    "weather_missing_fail_diff": 0.034,
+    "rating_missing_share": 0.115,
+    "rating_missing_fail_diff": 0.0546,
+    "interpretation": "informative"
+  },
+  "confounding": {
+    "global_slope": -0.2218,
+    "within_slope": 0.4888,
+    "confounder": "zone_type"
+  },
+  "validation": {
+    "logistic": {
+      "auc": null,
+      "recall_at_15": null,
+      "brier": null,
+      "cost": null
+    },
+    "hgb": {
+      "auc": null,
+      "recall_at_15": null,
+      "brier": null,
+      "cost": null
+    },
+    "knn_fixed": {
+      "k": null,
+      "auc": null,
+      "recall_at_15": null,
+      "brier": null,
+      "cost": null
+    },
+    "local_k": {
+      "auc": null,
+      "recall_at_15": null,
+      "brier": null,
+      "cost": null
+    },
+    "nn": {
+      "auc": null,
+      "recall_at_15": null,
+      "hidden_layers": [],
+      "early_stopping": null
+    }
+  },
+  "knn_scaling": "scaled or unscaled",
+  "investigation": {
+    "recall_before_fix": null,
+    "recall_after_fix": null
+  },
+  "local_k": {
+    "k_selected_on": "train_only",
+    "n_resamples": null,
+    "delta_cost_mean": null,
+    "delta_cost_std": null,
+    "claim": "improves / no difference / worse",
+    "mean_k_by_zone_type": {},
+    "failure_case_trip_ids": [],
+    "failure_reasons": []
+  },
+  "segment_interpretations": {
+    "0": "Frequent riders who book a lot averaging 12.84 trips with 24.1% failure rate, 98.21 EGP fare, and 57.4% cash.",
+    "1": "High failure riders with 65.0% fail rate, 3.71 trips on average, 14.39 km distance, and 100.05 EGP fare.",
+    "2": "Long distance card or wallet riders with 15.84 km trips, 161.89 EGP fare, only 21.8% cash, and 9.5% fail rate.",
+    "3": "Short trip low risk riders averaging 8.43 km, 85.98 EGP fare, 8.6% fail rate, and 3.59 trips."
+  },
+  "review_disagreements": [
+    {
+      "review_id": "56a453a55f",
+      "nb_pred": "Very good",
+      "svm_pred": "Bad",
+      "why": "NB saw positive words at the start like great reviews while SVM caught the negative words like GROSS and lame."
+    },
+    {
+      "review_id": "8e2d164036",
+      "nb_pred": "Excellent",
+      "svm_pred": "Very good",
+      "why": "NB gave Excellent because of words like excellent and perfect while SVM predicted Very good instead."
+    },
+    {
+      "review_id": "f99bdacfe9",
+      "nb_pred": "Excellent",
+      "svm_pred": "Very good",
+      "why": "NB picked Excellent from words like love and delicious while SVM gave Very good for the overall text."
+    },
+    {
+      "review_id": "3b7fa0d52c",
+      "nb_pred": "Very good",
+      "svm_pred": "Excellent",
+      "why": "NB went with Very good from normal positive words while SVM picked Excellent because of upscale shopping center."
+    },
+    {
+      "review_id": "6483628204",
+      "nb_pred": "Excellent",
+      "svm_pred": "Bad",
+      "why": "NB predicted Excellent from some positive words while SVM saw threw it in the trash and predicted Bad."
+    }
+  ],
+  "nn_scaling": {
+    "auc_scaled": null,
+    "auc_unscaled": null
+  },
+  "nn_decision": "deploy or do_not_deploy",
+  "segmentation": {
+    "method": "kmeans",
+    "k": 4,
+    "features": [
+      "nreq",
+      "failrate",
+      "avgfare",
+      "avgdist",
+      "cashshare"
+    ],
+    "scaled": true,
+    "silhouette": 0.2395,
+    "stability_ari": 0.9996,
+    "stability_method": "mean ARI across 5 seeds"
+  },
+  "decision": {
+    "rules_version": "V4",
+    "policy_name": "",
+    "public_holdout": {
+      "n_requests": 0,
+      "capacity": 0,
+      "budget": 0,
+      "n_actions": 0,
+      "total_cost": 0,
+      "est_benefit": {
+        "no_action": 0,
+        "top_risk_contact": 0,
+        "cost_aware": 0,
+        "proposed": 0
+      }
+    },
+    "segments_analysis": {
+      "validation": "",
+      "policy_without_segments_sim": 0,
+      "policy_with_segments_sim": 0,
+      "difference": 0,
+      "difference_std": 0,
+      "claim": "no_difference",
+      "explanation": "",
+      "segment_table": [
+        {
+          "cluster": 0,
+          "n_requests": 0,
+          "mean_est_loss": 0,
+          "share_actioned": 0
+        }
+      ]
+    },
+    "calibration": {
+      "method": "",
+      "split": "",
+      "brier_before": 0,
+      "brier_after": 0
+    },
+    "uncertainty": {
+      "metric": "recall_at_15",
+      "point": 0,
+      "ci_low": 0,
+      "ci_high": 0,
+      "method": "bootstrap",
+      "n_resamples": 200
+    },
+    "error_by_group": {
+      "group": "pickup_zone_type",
+      "miss_rate": {},
+      "worst_group": ""
+    }
+  }
+}
