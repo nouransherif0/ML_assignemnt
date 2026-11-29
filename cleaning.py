@@ -22,9 +22,6 @@ def fixfare(df):
     if "est_fare" not in out.columns:
         return out
     mask =  out["est_fare"]>1000
-    if "request_ts" in out.columns:
-        ts= pd.to_datetime(out["request_ts"],errors="coerce")
-        mask= mask | (ts>="2026-08-26")
 
     out.loc[mask,"est_fare"] = out.loc[mask,"est_fare"]/100.0
     return out

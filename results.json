@@ -1,7 +1,7 @@
 {
   "team_id": "20236111",
   "version": 11,
-  "self_reported_holdout_recall": null,
+  "self_reported_holdout_recall": 0.6856,
   "join": {
     "unmatched_before": 0.10735,
     "unmatched_zones": [
@@ -42,51 +42,68 @@
   },
   "validation": {
     "logistic": {
-      "auc": null,
-      "recall_at_15": null,
-      "brier": null,
-      "cost": null
+      "auc": 0.8345,
+      "recall_at_15": 0.4123,
+      "brier": 0.127,
+      "cost": 0.3894
     },
     "hgb": {
-      "auc": null,
-      "recall_at_15": null,
-      "brier": null,
-      "cost": null
+      "auc": 0.9429,
+      "recall_at_15": 0.6069,
+      "brier": 0.0679,
+      "cost": 0.2192
     },
     "knn_fixed": {
-      "k": null,
-      "auc": null,
-      "recall_at_15": null,
-      "brier": null,
-      "cost": null
-    },
-    "local_k": {
-      "auc": null,
-      "recall_at_15": null,
-      "brier": null,
-      "cost": null
+      "k": 41,
+      "auc": 0.8243,
+      "recall_at_15": 0.4274,
+      "brier": 0.1336,
+      "cost": 0.4304
     },
     "nn": {
-      "auc": null,
-      "recall_at_15": null,
-      "hidden_layers": [],
-      "early_stopping": null
+      "auc": 0.9186,
+      "recall_at_15": 0.5702,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "early_stopping": true
+    },
+    "local_k": {
+      "auc": 0.7904,
+      "recall_at_15": 0.3772,
+      "brier": 0.1427,
+      "cost": 0.4673
     }
   },
-  "knn_scaling": "scaled or unscaled",
+  "knn_scaling": "scaled",
   "investigation": {
-    "recall_before_fix": null,
-    "recall_after_fix": null
+    "recall_before_fix": 0.1527,
+    "recall_after_fix": 0.6489
   },
   "local_k": {
     "k_selected_on": "train_only",
-    "n_resamples": null,
-    "delta_cost_mean": null,
-    "delta_cost_std": null,
-    "claim": "improves / no difference / worse",
-    "mean_k_by_zone_type": {},
-    "failure_case_trip_ids": [],
-    "failure_reasons": []
+    "n_resamples": 5,
+    "delta_cost_mean": 0.0391,
+    "delta_cost_std": 0.0052,
+    "claim": "worse",
+    "mean_k_by_zone_type": {
+      "airport": 22.95,
+      "downtown": 23.68,
+      "midtown": 31.76,
+      "new_city": 25.41,
+      "suburb": 25.59
+    },
+    "failure_case_trip_ids": [
+      122806,
+      124685,
+      123209
+    ],
+    "failure_reasons": [
+      "Trip 122806 failed but Local-k scored it low (Local-k 0.00, HGB 0.01): its 3 nearest training trips all had labels [0, 0, 0] with k_i [15, 25, 25], so their consensus was [0.0, 0.0, 0.0]. HGB was wrong too, so this is mostly label noise: a downtown request with eta 8.3 min and surge 1.0 normally has low risk.",
+      "Trip 124685 failed but Local-k scored it low (Local-k 0.00, HGB 0.00): its 3 nearest training trips all had labels [0, 0, 0] with k_i [3, 3, 41], so their consensus was [0.0, 0.0, 0.0]. HGB was wrong too, so this is mostly label noise: a downtown request with eta 14.2 min and surge 1.9 normally has low risk.",
+      "Trip 123209 completed but Local-k scored it high (Local-k 1.00, HGB 0.70): its 3 nearest training trips all had labels [1, 1, 1] with k_i [3, 3, 3], so their consensus was [1.0, 1.0, 1.0]. HGB was wrong too, so this is mostly label noise: a midtown request with eta 5.2 min and surge 1.1 normally has high risk. The neighbours chose tiny k_i, so the consensus rests on a handful of trips and the score is extreme."
+    ]
   },
   "segment_interpretations": {
     "0": "Frequent riders who book a lot averaging 12.84 trips with 24.1% failure rate, 98.21 EGP fare, and 57.4% cash.",
@@ -127,10 +144,10 @@
     }
   ],
   "nn_scaling": {
-    "auc_scaled": null,
-    "auc_unscaled": null
+    "auc_scaled": 0.9186,
+    "auc_unscaled": 0.8933
   },
-  "nn_decision": "deploy or do_not_deploy",
+  "nn_decision": "do_not_deploy",
   "segmentation": {
     "method": "kmeans",
     "k": 4,
