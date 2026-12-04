@@ -1,7 +1,7 @@
 {
   "team_id": "20236111",
   "version": 11,
-  "self_reported_holdout_recall": 0.6856,
+  "self_reported_holdout_recall": 0.6818,
   "join": {
     "unmatched_before": 0.10735,
     "unmatched_zones": [
@@ -48,10 +48,10 @@
       "cost": 0.3894
     },
     "hgb": {
-      "auc": 0.9429,
-      "recall_at_15": 0.6069,
-      "brier": 0.0679,
-      "cost": 0.2192
+      "auc": 0.9431,
+      "recall_at_15": 0.6093,
+      "brier": 0.0681,
+      "cost": 0.2229
     },
     "knn_fixed": {
       "k": 41,
@@ -78,8 +78,8 @@
   },
   "knn_scaling": "scaled",
   "investigation": {
-    "recall_before_fix": 0.1527,
-    "recall_after_fix": 0.6489
+    "recall_before_fix": 0.1603,
+    "recall_after_fix": 0.6504
   },
   "local_k": {
     "k_selected_on": "train_only",
@@ -96,13 +96,13 @@
     },
     "failure_case_trip_ids": [
       122806,
-      124685,
+      122306,
       123209
     ],
     "failure_reasons": [
-      "Trip 122806 failed but Local-k scored it low (Local-k 0.00, HGB 0.01): its 3 nearest training trips all had labels [0, 0, 0] with k_i [15, 25, 25], so their consensus was [0.0, 0.0, 0.0]. HGB was wrong too, so this is mostly label noise: a downtown request with eta 8.3 min and surge 1.0 normally has low risk.",
-      "Trip 124685 failed but Local-k scored it low (Local-k 0.00, HGB 0.00): its 3 nearest training trips all had labels [0, 0, 0] with k_i [3, 3, 41], so their consensus was [0.0, 0.0, 0.0]. HGB was wrong too, so this is mostly label noise: a downtown request with eta 14.2 min and surge 1.9 normally has low risk.",
-      "Trip 123209 completed but Local-k scored it high (Local-k 1.00, HGB 0.70): its 3 nearest training trips all had labels [1, 1, 1] with k_i [3, 3, 3], so their consensus was [1.0, 1.0, 1.0]. HGB was wrong too, so this is mostly label noise: a midtown request with eta 5.2 min and surge 1.1 normally has high risk. The neighbours chose tiny k_i, so the consensus rests on a handful of trips and the score is extreme."
+      "Trip 122806 actually failed but local-k gave 0.00 because its 3 nearest training neighbours had labels [0, 0, 0] and k_i [15, 25, 25], and HGB also scored it 0.01 so it looks like a noisy downtown trip.",
+      "Trip 122306 actually failed but local-k gave 0.00 because its 3 nearest training neighbours had labels [0, 0, 0] and k_i [9, 3, 25], and HGB also scored it 0.13 so it looks like a noisy downtown trip.",
+      "Trip 123209 completed but local-k gave 1.00 since all 3 nearest neighbours failed [1, 1, 1] with tiny k_i [3, 3, 3], making the consensus score 1.0 even though the trip succeeded."
     ]
   },
   "segment_interpretations": {
