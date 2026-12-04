@@ -1,6 +1,6 @@
-# ML_assignemnt
 
-## Member 2 - Modelling and prediction (Tasks 3, 3b, 5, 6, 8)
+
+## kenzi (Tasks 3,3b,5,6,8)
 
 | Task | What was done | Where |
 |---|---|---|
