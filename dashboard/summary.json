@@ -1,0 +1,310 @@
+{
+  "models": {
+    "logistic": {
+      "auc": 0.8345,
+      "recall_at_15": 0.4123,
+      "brier": 0.127,
+      "cost": 0.3894
+    },
+    "hgb": {
+      "auc": 0.9431,
+      "recall_at_15": 0.6093,
+      "brier": 0.0681,
+      "cost": 0.2229
+    },
+    "knn_fixed": {
+      "k": 41,
+      "auc": 0.8243,
+      "recall_at_15": 0.4274,
+      "brier": 0.1336,
+      "cost": 0.4304
+    },
+    "nn": {
+      "auc": 0.9186,
+      "recall_at_15": 0.5702,
+      "hidden_layers": [
+        64,
+        32
+      ],
+      "early_stopping": true
+    },
+    "local_k": {
+      "auc": 0.7904,
+      "recall_at_15": 0.3772,
+      "brier": 0.1427,
+      "cost": 0.4673
+    }
+  },
+  "holdout": {
+    "n_requests": 2859,
+    "capacity": 428,
+    "budget": 8577.0,
+    "n_actions": 428,
+    "actions_by_type": {
+      "NO_ACTION": 2431,
+      "CONTACT_CUSTOMER": 175,
+      "REASSIGN_DRIVER": 88,
+      "OFFER_INCENTIVE": 165
+    },
+    "total_cost": 7145.0,
+    "est_benefit_total": 7476.25,
+    "note": "estimated benefit under published assumptions - simulated, not observed profit"
+  },
+  "simulated": true,
+  "groups": [
+    {
+      "cluster": 0,
+      "customers": 852,
+      "requests": 914,
+      "meanLoss": 159.52,
+      "actionShare": 0.1685,
+      "profile": "Frequent riders who book a lot averaging 12.84 trips with 24.1% failure rate, 98.21 EGP fare, and 57.4% cash."
+    },
+    {
+      "cluster": 1,
+      "customers": 1049,
+      "requests": 382,
+      "meanLoss": 75.42,
+      "actionShare": 0.2173,
+      "profile": "High failure riders with 65.0% fail rate, 3.71 trips on average, 14.39 km distance, and 100.05 EGP fare."
+    },
+    {
+      "cluster": 2,
+      "customers": 970,
+      "requests": 375,
+      "meanLoss": 104.35,
+      "actionShare": 0.0773,
+      "profile": "Long distance card or wallet riders with 15.84 km trips, 161.89 EGP fare, only 21.8% cash, and 9.5% fail rate."
+    },
+    {
+      "cluster": 3,
+      "customers": 2433,
+      "requests": 1071,
+      "meanLoss": 94.68,
+      "actionShare": 0.1391,
+      "profile": "Short trip low risk riders averaging 8.43 km, 85.98 EGP fare, 8.6% fail rate, and 3.59 trips."
+    }
+  ],
+  "topRequests": [
+    {
+      "trip_id": 133510,
+      "customer_id": 23794,
+      "cluster": 3,
+      "pickup": "Sheikh Zayed",
+      "dropoff": "Agouza",
+      "p_fail": 0.984963,
+      "action": "REASSIGN_DRIVER",
+      "est_loss": 80.0,
+      "est_benefit": 12.578964
+    },
+    {
+      "trip_id": 131455,
+      "customer_id": 24121,
+      "cluster": 3,
+      "pickup": "Madinaty",
+      "dropoff": "Khanka",
+      "p_fail": 0.984561,
+      "action": "REASSIGN_DRIVER",
+      "est_loss": 90.0,
+      "est_benefit": 16.013672
+    },
+    {
+      "trip_id": 131439,
+      "customer_id": 22177,
+      "cluster": null,
+      "pickup": "Madinaty",
+      "dropoff": "Cairo Airport",
+      "p_fail": 0.984509,
+      "action": "CONTACT_CUSTOMER",
+      "est_loss": 50.0,
+      "est_benefit": 2.383817
+    },
+    {
+      "trip_id": 134018,
+      "customer_id": 25578,
+      "cluster": 0,
+      "pickup": "Cairo Airport",
+      "dropoff": "Agouza",
+      "p_fail": 0.981984,
+      "action": "OFFER_INCENTIVE",
+      "est_loss": 110.0,
+      "est_benefit": 29.410032
+    },
+    {
+      "trip_id": 133736,
+      "customer_id": 25260,
+      "cluster": 1,
+      "pickup": "Cairo Airport",
+      "dropoff": "Mohandessin",
+      "p_fail": 0.981711,
+      "action": "OFFER_INCENTIVE",
+      "est_loss": 90.0,
+      "est_benefit": 18.594695
+    },
+    {
+      "trip_id": 132452,
+      "customer_id": 24700,
+      "cluster": 0,
+      "pickup": "Cairo Airport",
+      "dropoff": "Nasr City",
+      "p_fail": 0.981653,
+      "action": "OFFER_INCENTIVE",
+      "est_loss": 170.0,
+      "est_benefit": 61.784556
+    },
+    {
+      "trip_id": 133737,
+      "customer_id": 25260,
+      "cluster": 1,
+      "pickup": "Cairo Airport",
+      "dropoff": "Mohandessin",
+      "p_fail": 0.981625,
+      "action": "REASSIGN_DRIVER",
+      "est_loss": 90.0,
+      "est_benefit": 15.921187
+    },
+    {
+      "trip_id": 134115,
+      "customer_id": 21001,
+      "cluster": 1,
+      "pickup": "Khanka",
+      "dropoff": "6th October",
+      "p_fail": 0.981538,
+      "action": "REASSIGN_DRIVER",
+      "est_loss": 90.0,
+      "est_benefit": 15.918447
+    },
+    {
+      "trip_id": 133890,
+      "customer_id": 20993,
+      "cluster": null,
+      "pickup": "Cairo Airport",
+      "dropoff": "Sheikh Zayed",
+      "p_fail": 0.981409,
+      "action": "CONTACT_CUSTOMER",
+      "est_loss": 50.0,
+      "est_benefit": 2.360567
+    },
+    {
+      "trip_id": 133719,
+      "customer_id": 23827,
+      "cluster": 3,
+      "pickup": "Cairo Airport",
+      "dropoff": "Madinaty",
+      "p_fail": 0.980499,
+      "action": "OFFER_INCENTIVE",
+      "est_loss": 110.0,
+      "est_benefit": 29.32019
+    },
+    {
+      "trip_id": 133757,
+      "customer_id": 21004,
+      "cluster": 0,
+      "pickup": "6th October",
+      "dropoff": "Zamalek",
+      "p_fail": 0.979971,
+      "action": "OFFER_INCENTIVE",
+      "est_loss": 110.0,
+      "est_benefit": 29.288246
+    },
+    {
+      "trip_id": 133499,
+      "customer_id": 25338,
+      "cluster": 3,
+      "pickup": "Madinaty",
+      "dropoff": "Heliopolis",
+      "p_fail": 0.979935,
+      "action": "REASSIGN_DRIVER",
+      "est_loss": 70.0,
+      "est_benefit": 9.008407
+    },
+    {
+      "trip_id": 133512,
+      "customer_id": 23794,
+      "cluster": 3,
+      "pickup": "Sheikh Zayed",
+      "dropoff": "Agouza",
+      "p_fail": 0.979677,
+      "action": "REASSIGN_DRIVER",
+      "est_loss": 80.0,
+      "est_benefit": 12.430956
+    },
+    {
+      "trip_id": 131043,
+      "customer_id": 25844,
+      "cluster": 3,
+      "pickup": "Khanka",
+      "dropoff": "Cairo Airport",
+      "p_fail": 0.979264,
+      "action": "OFFER_INCENTIVE",
+      "est_loss": 80.0,
+      "est_benefit": 13.087616
+    },
+    {
+      "trip_id": 133385,
+      "customer_id": 21531,
+      "cluster": 2,
+      "pickup": "Sheikh Zayed",
+      "dropoff": "Abdeen",
+      "p_fail": 0.979103,
+      "action": "CONTACT_CUSTOMER",
+      "est_loss": 60.0,
+      "est_benefit": 3.811927
+    },
+    {
+      "trip_id": 131308,
+      "customer_id": 23838,
+      "cluster": 1,
+      "pickup": "Tora",
+      "dropoff": "Zamalek",
+      "p_fail": 0.979085,
+      "action": "CONTACT_CUSTOMER",
+      "est_loss": 60.0,
+      "est_benefit": 3.811765
+    },
+    {
+      "trip_id": 133273,
+      "customer_id": 22936,
+      "cluster": 1,
+      "pickup": "Qalyub",
+      "dropoff": "Agouza",
+      "p_fail": 0.97773,
+      "action": "CONTACT_CUSTOMER",
+      "est_loss": 50.0,
+      "est_benefit": 2.332975
+    },
+    {
+      "trip_id": 131182,
+      "customer_id": 21911,
+      "cluster": 1,
+      "pickup": "Cairo Airport",
+      "dropoff": "Ramses",
+      "p_fail": 0.977651,
+      "action": "CONTACT_CUSTOMER",
+      "est_loss": 50.0,
+      "est_benefit": 2.332382
+    },
+    {
+      "trip_id": 131165,
+      "customer_id": 22836,
+      "cluster": 1,
+      "pickup": "Cairo Airport",
+      "dropoff": "6th October",
+      "p_fail": 0.977522,
+      "action": "CONTACT_CUSTOMER",
+      "est_loss": 50.0,
+      "est_benefit": 2.331415
+    },
+    {
+      "trip_id": 130709,
+      "customer_id": 21816,
+      "cluster": 0,
+      "pickup": "Cairo Airport",
+      "dropoff": "Shubra",
+      "p_fail": 0.977487,
+      "action": "OFFER_INCENTIVE",
+      "est_loss": 130.0,
+      "est_benefit": 39.89032
+    }
+  ]
+}

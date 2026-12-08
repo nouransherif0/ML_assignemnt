@@ -5,7 +5,6 @@ WORKDIR /app
 COPY service/requirements.txt /app/service/requirements.txt
 RUN pip install --no-cache-dir -r /app/service/requirements.txt
 
-# The build context is the root of T_<leaderID>.zip after extraction.
 COPY . /app
 
 EXPOSE 8000
