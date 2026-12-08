@@ -1,0 +1,4 @@
+Method,Brier Score
+Original,0.06876595354564424
+Platt Scaling,0.06991140644786663
+Isotonic Regression,0.06828580569805964

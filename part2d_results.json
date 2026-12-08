@@ -1,0 +1,55 @@
+{
+    "evaluation_requests": 2721,
+    "calibration_requests": 2721,
+    "calibration": {
+        "original_brier": 0.06876595354564424,
+        "platt_brier": 0.06991140644786663,
+        "isotonic_brier": 0.06828580569805964,
+        "best_method": "Isotonic Regression"
+    },
+    "uncertainty": {
+        "metric": "Recall",
+        "threshold": 0.5,
+        "recall": 0.7400318979266348,
+        "confidence_level": 0.95,
+        "lower": 0.7056962025316456,
+        "upper": 0.7726640295757942,
+        "bootstrap_repetitions": 2000,
+        "bootstrap_seed": 42
+    },
+    "misses_by_zone_type": [
+        {
+            "zone_type": "airport",
+            "actual_failures": 52,
+            "missed_failures": 1,
+            "miss_rate": 0.0192
+        },
+        {
+            "zone_type": "downtown",
+            "actual_failures": 86,
+            "missed_failures": 24,
+            "miss_rate": 0.2791
+        },
+        {
+            "zone_type": "midtown",
+            "actual_failures": 139,
+            "missed_failures": 97,
+            "miss_rate": 0.6978
+        },
+        {
+            "zone_type": "new_city",
+            "actual_failures": 193,
+            "missed_failures": 20,
+            "miss_rate": 0.1036
+        },
+        {
+            "zone_type": "suburb",
+            "actual_failures": 157,
+            "missed_failures": 21,
+            "miss_rate": 0.1338
+        }
+    ],
+    "miss_definition": "Actual failure predicted as success",
+    "zone_reference": "Pickup zone type",
+    "evaluation_note": "Evaluation set was not used to fit calibration models."
+}

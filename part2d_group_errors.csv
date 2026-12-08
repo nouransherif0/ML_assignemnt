@@ -1,0 +1,6 @@
+zone_type,actual_failures,missed_failures,miss_rate
+airport,52,1,0.0192
+downtown,86,24,0.2791
+midtown,139,97,0.6978
+new_city,193,20,0.1036
+suburb,157,21,0.1338

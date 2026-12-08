@@ -1,0 +1,19 @@
+{
+    "validation_requests": 3468,
+    "segment_free": {
+        "simulated_benefit": 10222.0,
+        "total_cost": 8820,
+        "actions": 520
+    },
+    "segment_informed": {
+        "simulated_benefit": 9642.0,
+        "total_cost": 8675,
+        "actions": 520
+    },
+    "difference_informed_minus_free": -580.0,
+    "bootstrap_std": 140.7449728460691,
+    "claim": "hurts",
+    "bootstrap_repetitions": 2000,
+    "bootstrap_seed": 42,
+    "evaluation": "True validation labels; same individual customer loss for both policies"
+}
