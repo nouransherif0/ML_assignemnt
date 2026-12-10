@@ -57,7 +57,7 @@ Capacity is 15% of submitted records, and budget is 3 EGP per record.
 
 Start the API, then run from the team submission root:
 
-`python test_request.py http://127.0.0.1:8000 pack_v11/CairoGo_pack_v11/holdout_inputs.csv`
+`python service/test_request.py http://127.0.0.1:8000 pack_v11/CairoGo_pack_v11/holdout_inputs.csv`
 
 This checks `/health` and sends the first five records to `/predict`.
 

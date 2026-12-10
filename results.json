@@ -165,55 +165,85 @@
   },
   "decision": {
     "rules_version": "V4",
-    "policy_name": "",
+    "policy_name": "proposed",
     "public_holdout": {
-      "n_requests": 0,
-      "capacity": 0,
-      "budget": 0,
-      "n_actions": 0,
-      "total_cost": 0,
+      "n_requests": 2859,
+      "capacity": 428,
+      "budget": 8577.0,
+      "n_actions": 428,
+      "total_cost": 7145.0,
       "est_benefit": {
-        "no_action": 0,
-        "top_risk_contact": 0,
-        "cost_aware": 0,
-        "proposed": 0
+        "no_action": 0.0,
+        "top_risk_contact": 3112.3,
+        "cost_aware": 7464.1,
+        "proposed": 7476.25
       }
     },
     "segments_analysis": {
-      "validation": "",
-      "policy_without_segments_sim": 0,
-      "policy_with_segments_sim": 0,
-      "difference": 0,
-      "difference_std": 0,
-      "claim": "no_difference",
-      "explanation": "",
+      "validation": "validation_predictions.csv (3468 matched requests)",
+      "policy_without_segments_sim": 10222.0,
+      "policy_with_segments_sim": 9642.0,
+      "difference": -580.0,
+      "difference_std": 140.745,
+      "claim": "hurts",
+      "explanation": "Using customer segments to adjust the action policy reduced simulated benefit by 580.0 EGP (std 140.745) over 2000 bootstrap repetitions on validation data, so we keep the segment-free policy.",
       "segment_table": [
         {
+          "cluster": -1,
+          "n_requests": 117,
+          "mean_est_loss": 52.74,
+          "share_actioned": 0.1111
+        },
+        {
           "cluster": 0,
-          "n_requests": 0,
-          "mean_est_loss": 0,
-          "share_actioned": 0
+          "n_requests": 914,
+          "mean_est_loss": 159.52,
+          "share_actioned": 0.1685
+        },
+        {
+          "cluster": 1,
+          "n_requests": 382,
+          "mean_est_loss": 75.42,
+          "share_actioned": 0.2173
+        },
+        {
+          "cluster": 2,
+          "n_requests": 375,
+          "mean_est_loss": 104.35,
+          "share_actioned": 0.0773
+        },
+        {
+          "cluster": 3,
+          "n_requests": 1071,
+          "mean_est_loss": 94.68,
+          "share_actioned": 0.1391
         }
       ]
     },
     "calibration": {
-      "method": "",
-      "split": "",
-      "brier_before": 0,
-      "brier_after": 0
+      "method": "isotonic",
+      "split": "validation",
+      "brier_before": 0.0688,
+      "brier_after": 0.0683
     },
     "uncertainty": {
       "metric": "recall_at_15",
-      "point": 0,
-      "ci_low": 0,
-      "ci_high": 0,
+      "point": 0.6093,
+      "ci_low": 0.5891,
+      "ci_high": 0.6333,
       "method": "bootstrap",
       "n_resamples": 200
     },
     "error_by_group": {
       "group": "pickup_zone_type",
-      "miss_rate": {},
-      "worst_group": ""
+      "miss_rate": {
+        "airport": 0.0192,
+        "downtown": 0.2791,
+        "midtown": 0.6978,
+        "new_city": 0.1036,
+        "suburb": 0.1338
+      },
+      "worst_group": "midtown"
     }
   }
 }
